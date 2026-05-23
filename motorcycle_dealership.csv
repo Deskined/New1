@@ -1,0 +1,1001 @@
+Brand,Model,Motorcycle_Type,Fuel_Type,Transmission,Color,Branch_Location,Price_PHP,Engine_CC,Units_Sold,Purchase_Date,Delivery_Date
+KTM,Duke 790,Scooter,Gasoline,Automatic,Orange,Davao,217900,817,36,2025-01-01,2025-01-03
+Suzuki,Duke 790,Touring,Gasoline,Automatic,White,Cebu,399658,490,18,2025-01-02,2025-01-04
+Honda,Duke 790,Scooter,Gasoline,Automatic,Black,Manila,580364,302,16,2025-01-03,2025-01-05
+Suzuki,Duke 790,Touring,Gasoline,Manual,Black,Cavite,778419,779,41,2025-01-04,2025-01-06
+Suzuki,GSXR1000,Naked,Gasoline,Manual,Black,Cavite,603116,486,18,2025-01-05,2025-01-07
+Yamaha,GSXR1000,Sport,Gasoline,Automatic,Red,Cavite,593066,884,22,2025-01-06,2025-01-08
+Honda,R1,Naked,Gasoline,Manual,Red,Davao,344179,763,2,2025-01-07,2025-01-09
+Honda,Ninja ZX25R,Sport,Gasoline,Automatic,Blue,Cebu,513961,899,21,2025-01-08,2025-01-10
+Honda,Duke 790,Sport,Gasoline,Automatic,Blue,Cavite,621529,164,36,2025-01-09,2025-01-11
+Suzuki,R1,Sport,Gasoline,Manual,Blue,Cavite,657263,540,44,2025-01-10,2025-01-12
+KTM,Ninja ZX25R,Naked,Gasoline,Automatic,Red,Manila,234226,479,39,2025-01-11,2025-01-13
+Honda,CBR650R,Sport,Gasoline,Automatic,Red,Manila,1042454,379,47,2025-01-12,2025-01-14
+Suzuki,GSXR1000,Naked,Gasoline,Manual,Blue,Cebu,571818,267,39,2025-01-13,2025-01-15
+Yamaha,Ninja ZX25R,Scooter,Gasoline,Automatic,Blue,Cebu,136396,876,29,2025-01-14,2025-01-16
+KTM,CBR650R,Touring,Gasoline,Automatic,Orange,Laguna,198920,864,26,2025-01-15,2025-01-17
+Yamaha,Ninja ZX25R,Touring,Gasoline,Manual,Blue,Manila,486547,977,21,2025-01-16,2025-01-18
+KTM,GSXR1000,Sport,Gasoline,Automatic,Orange,Laguna,274999,834,17,2025-01-17,2025-01-19
+Suzuki,GSXR1000,Naked,Gasoline,Manual,White,Davao,143014,701,16,2025-01-18,2025-01-20
+Kawasaki,R1,Touring,Gasoline,Automatic,Red,Laguna,674699,135,31,2025-01-19,2025-01-21
+KTM,Duke 790,Naked,Gasoline,Manual,Blue,Cavite,265550,744,9,2025-01-20,2025-01-22
+Yamaha,Ninja ZX25R,Naked,Gasoline,Manual,Red,Laguna,1113994,150,31,2025-01-21,2025-01-23
+Suzuki,Ninja ZX25R,Sport,Gasoline,Manual,Red,Cebu,418585,545,14,2025-01-22,2025-01-24
+KTM,CBR650R,Touring,Gasoline,Automatic,Red,Davao,1174697,787,49,2025-01-23,2025-01-25
+Kawasaki,GSXR1000,Sport,Gasoline,Manual,White,Cavite,1124890,345,37,2025-01-24,2025-01-26
+Kawasaki,Ninja ZX25R,Sport,Gasoline,Manual,Black,Laguna,402341,977,2,2025-01-25,2025-01-27
+Honda,GSXR1000,Touring,Gasoline,Manual,Blue,Davao,436778,620,48,2025-01-26,2025-01-28
+Honda,Ninja ZX25R,Touring,Gasoline,Manual,Black,Davao,1115141,361,46,2025-01-27,2025-01-29
+Yamaha,R1,Scooter,Gasoline,Manual,Black,Cavite,740197,361,14,2025-01-28,2025-01-30
+KTM,Duke 790,Scooter,Gasoline,Automatic,Black,Laguna,585200,343,33,2025-01-29,2025-01-31
+KTM,Ninja ZX25R,Naked,Gasoline,Automatic,Red,Davao,556379,611,35,2025-01-30,2025-02-01
+Honda,GSXR1000,Touring,Gasoline,Automatic,Orange,Davao,605754,585,39,2025-01-31,2025-02-02
+KTM,R1,Scooter,Gasoline,Automatic,Red,Manila,1116149,787,47,2025-02-01,2025-02-03
+KTM,Ninja ZX25R,Naked,Gasoline,Automatic,Red,Davao,426030,759,20,2025-02-02,2025-02-04
+Kawasaki,CBR650R,Naked,Gasoline,Automatic,Black,Manila,408055,268,2,2025-02-03,2025-02-05
+Honda,Duke 790,Naked,Gasoline,Automatic,Red,Laguna,168422,313,41,2025-02-04,2025-02-06
+Suzuki,Ninja ZX25R,Scooter,Gasoline,Manual,Black,Laguna,1095691,379,19,2025-02-05,2025-02-07
+Honda,R1,Touring,Gasoline,Automatic,Orange,Laguna,415513,192,37,2025-02-06,2025-02-08
+Suzuki,CBR650R,Sport,Gasoline,Manual,Blue,Cebu,1038378,740,18,2025-02-07,2025-02-09
+Kawasaki,R1,Naked,Gasoline,Manual,Black,Laguna,812722,460,16,2025-02-08,2025-02-10
+Yamaha,R1,Scooter,Gasoline,Automatic,Orange,Davao,966388,795,4,2025-02-09,2025-02-11
+KTM,CBR650R,Scooter,Gasoline,Manual,Blue,Cavite,1114104,945,12,2025-02-10,2025-02-12
+Kawasaki,R1,Sport,Gasoline,Manual,White,Manila,433548,998,29,2025-02-11,2025-02-13
+KTM,CBR650R,Sport,Gasoline,Manual,Black,Cebu,924156,533,7,2025-02-12,2025-02-14
+Yamaha,Ninja ZX25R,Scooter,Gasoline,Manual,Black,Laguna,1106163,424,14,2025-02-13,2025-02-15
+Yamaha,CBR650R,Touring,Gasoline,Automatic,White,Laguna,895363,726,12,2025-02-14,2025-02-16
+Kawasaki,CBR650R,Sport,Gasoline,Automatic,White,Cavite,432621,481,35,2025-02-15,2025-02-17
+Yamaha,Duke 790,Scooter,Gasoline,Automatic,Black,Cavite,552697,380,5,2025-02-16,2025-02-18
+Suzuki,CBR650R,Sport,Gasoline,Automatic,White,Cebu,811658,477,17,2025-02-17,2025-02-19
+Yamaha,CBR650R,Touring,Gasoline,Automatic,Red,Manila,765493,856,42,2025-02-18,2025-02-20
+KTM,Ninja ZX25R,Naked,Gasoline,Automatic,Blue,Laguna,847976,645,32,2025-02-19,2025-02-21
+KTM,Duke 790,Sport,Gasoline,Automatic,Blue,Cebu,558705,648,10,2025-02-20,2025-02-22
+KTM,GSXR1000,Touring,Gasoline,Automatic,Blue,Davao,382619,961,43,2025-02-21,2025-02-23
+KTM,Ninja ZX25R,Scooter,Gasoline,Automatic,Red,Davao,686954,880,17,2025-02-22,2025-02-24
+Suzuki,Ninja ZX25R,Sport,Gasoline,Automatic,White,Cebu,438766,818,5,2025-02-23,2025-02-25
+Honda,GSXR1000,Sport,Gasoline,Manual,Orange,Laguna,187573,408,45,2025-02-24,2025-02-26
+Kawasaki,CBR650R,Scooter,Gasoline,Automatic,White,Cebu,349152,436,42,2025-02-25,2025-02-27
+KTM,R1,Naked,Gasoline,Manual,Black,Laguna,390435,223,9,2025-02-26,2025-02-28
+Yamaha,Duke 790,Scooter,Gasoline,Manual,Blue,Cavite,238477,321,49,2025-02-27,2025-03-01
+KTM,R1,Sport,Gasoline,Manual,White,Cebu,378530,606,33,2025-02-28,2025-03-02
+Yamaha,GSXR1000,Scooter,Gasoline,Manual,Orange,Laguna,899472,350,36,2025-03-01,2025-03-03
+Yamaha,Ninja ZX25R,Touring,Gasoline,Automatic,Black,Cebu,420687,969,36,2025-03-02,2025-03-04
+KTM,Ninja ZX25R,Scooter,Gasoline,Manual,Red,Cebu,1095197,739,18,2025-03-03,2025-03-05
+Suzuki,Duke 790,Sport,Gasoline,Automatic,Red,Laguna,639603,742,9,2025-03-04,2025-03-06
+Yamaha,Ninja ZX25R,Scooter,Gasoline,Automatic,Orange,Laguna,494380,489,29,2025-03-05,2025-03-07
+Yamaha,Ninja ZX25R,Naked,Gasoline,Manual,Black,Manila,881125,492,14,2025-03-06,2025-03-08
+KTM,Duke 790,Scooter,Gasoline,Automatic,Blue,Cebu,369385,694,25,2025-03-07,2025-03-09
+Yamaha,Duke 790,Naked,Gasoline,Manual,White,Davao,981626,714,15,2025-03-08,2025-03-10
+Yamaha,GSXR1000,Touring,Gasoline,Manual,Black,Cebu,175790,199,6,2025-03-09,2025-03-11
+KTM,Ninja ZX25R,Naked,Gasoline,Automatic,Red,Cebu,1013044,166,42,2025-03-10,2025-03-12
+KTM,Ninja ZX25R,Scooter,Gasoline,Automatic,Orange,Laguna,676543,546,29,2025-03-11,2025-03-13
+Kawasaki,GSXR1000,Sport,Gasoline,Manual,Orange,Cebu,1139926,960,15,2025-03-12,2025-03-14
+Suzuki,CBR650R,Naked,Gasoline,Automatic,White,Cebu,398953,305,29,2025-03-13,2025-03-15
+Suzuki,CBR650R,Touring,Gasoline,Automatic,Orange,Davao,181894,669,4,2025-03-14,2025-03-16
+Yamaha,CBR650R,Naked,Gasoline,Automatic,Orange,Laguna,516048,195,18,2025-03-15,2025-03-17
+Suzuki,GSXR1000,Naked,Gasoline,Manual,Black,Cebu,359720,692,49,2025-03-16,2025-03-18
+Yamaha,Ninja ZX25R,Naked,Gasoline,Manual,Blue,Cavite,1128966,229,44,2025-03-17,2025-03-19
+Kawasaki,GSXR1000,Touring,Gasoline,Automatic,White,Manila,911868,324,39,2025-03-18,2025-03-20
+KTM,GSXR1000,Scooter,Gasoline,Automatic,Black,Davao,486245,225,16,2025-03-19,2025-03-21
+KTM,CBR650R,Naked,Gasoline,Automatic,Blue,Cebu,102490,892,11,2025-03-20,2025-03-22
+KTM,R1,Naked,Gasoline,Automatic,Black,Cavite,912307,431,14,2025-03-21,2025-03-23
+Suzuki,Ninja ZX25R,Sport,Gasoline,Automatic,Black,Cebu,685108,710,3,2025-03-22,2025-03-24
+Kawasaki,CBR650R,Touring,Gasoline,Manual,Orange,Cebu,351265,807,42,2025-03-23,2025-03-25
+Suzuki,R1,Naked,Gasoline,Automatic,Blue,Laguna,81539,501,38,2025-03-24,2025-03-26
+Suzuki,R1,Touring,Gasoline,Manual,White,Laguna,392579,779,45,2025-03-25,2025-03-27
+Kawasaki,Duke 790,Naked,Gasoline,Automatic,White,Laguna,595584,802,42,2025-03-26,2025-03-28
+Kawasaki,Ninja ZX25R,Scooter,Gasoline,Manual,Blue,Cavite,143965,523,18,2025-03-27,2025-03-29
+Kawasaki,R1,Scooter,Gasoline,Automatic,Orange,Cebu,328099,897,20,2025-03-28,2025-03-30
+Kawasaki,CBR650R,Naked,Gasoline,Manual,Red,Manila,1110065,345,48,2025-03-29,2025-03-31
+KTM,Duke 790,Scooter,Gasoline,Automatic,Black,Davao,875379,719,25,2025-03-30,2025-04-01
+Honda,Ninja ZX25R,Naked,Gasoline,Manual,Orange,Laguna,847610,306,38,2025-03-31,2025-04-02
+Honda,GSXR1000,Scooter,Gasoline,Manual,Blue,Laguna,806826,431,13,2025-04-01,2025-04-03
+Kawasaki,CBR650R,Sport,Gasoline,Manual,Black,Cebu,986395,646,4,2025-04-02,2025-04-04
+Honda,R1,Sport,Gasoline,Manual,White,Cebu,1140194,520,14,2025-04-03,2025-04-05
+Honda,R1,Sport,Gasoline,Manual,Red,Cavite,416430,128,33,2025-04-04,2025-04-06
+Kawasaki,CBR650R,Touring,Gasoline,Manual,White,Cavite,742714,987,28,2025-04-05,2025-04-07
+Honda,R1,Touring,Gasoline,Automatic,Blue,Laguna,690724,972,37,2025-04-06,2025-04-08
+Suzuki,Duke 790,Sport,Gasoline,Manual,Black,Cebu,290448,928,8,2025-04-07,2025-04-09
+Yamaha,Ninja ZX25R,Touring,Gasoline,Automatic,Blue,Manila,1050278,405,44,2025-04-08,2025-04-10
+Yamaha,Duke 790,Scooter,Gasoline,Automatic,Black,Davao,575919,339,34,2025-04-09,2025-04-11
+Kawasaki,R1,Naked,Gasoline,Automatic,Orange,Cebu,1157209,734,44,2025-04-10,2025-04-12
+KTM,GSXR1000,Naked,Gasoline,Automatic,Red,Cebu,890927,544,5,2025-04-11,2025-04-13
+Kawasaki,Ninja ZX25R,Naked,Gasoline,Automatic,Orange,Cavite,930982,225,5,2025-04-12,2025-04-14
+KTM,Ninja ZX25R,Sport,Gasoline,Manual,Orange,Davao,292456,645,31,2025-04-13,2025-04-15
+Yamaha,CBR650R,Touring,Gasoline,Manual,Blue,Laguna,455325,697,45,2025-04-14,2025-04-16
+Kawasaki,CBR650R,Scooter,Gasoline,Manual,Red,Cebu,546589,433,9,2025-04-15,2025-04-17
+Suzuki,GSXR1000,Scooter,Gasoline,Automatic,Black,Laguna,376213,782,42,2025-04-16,2025-04-18
+Honda,Ninja ZX25R,Sport,Gasoline,Manual,Black,Cebu,983275,634,32,2025-04-17,2025-04-19
+KTM,GSXR1000,Scooter,Gasoline,Manual,White,Laguna,250205,187,33,2025-04-18,2025-04-20
+Honda,CBR650R,Scooter,Gasoline,Manual,Black,Davao,998196,757,3,2025-04-19,2025-04-21
+Honda,CBR650R,Scooter,Gasoline,Manual,Blue,Cavite,653881,350,30,2025-04-20,2025-04-22
+Kawasaki,Ninja ZX25R,Scooter,Gasoline,Manual,Orange,Davao,1098454,229,12,2025-04-21,2025-04-23
+Honda,Duke 790,Touring,Gasoline,Automatic,Orange,Manila,85209,896,29,2025-04-22,2025-04-24
+Suzuki,R1,Scooter,Gasoline,Manual,Orange,Cavite,479749,985,3,2025-04-23,2025-04-25
+Honda,CBR650R,Naked,Gasoline,Automatic,Red,Davao,1138503,549,26,2025-04-24,2025-04-26
+Kawasaki,CBR650R,Sport,Gasoline,Automatic,Black,Manila,721621,379,30,2025-04-25,2025-04-27
+Suzuki,Duke 790,Touring,Gasoline,Automatic,Blue,Cebu,810212,553,9,2025-04-26,2025-04-28
+Yamaha,Duke 790,Scooter,Gasoline,Automatic,Red,Cebu,418526,558,26,2025-04-27,2025-04-29
+Honda,GSXR1000,Touring,Gasoline,Automatic,White,Laguna,219005,331,2,2025-04-28,2025-04-30
+Kawasaki,GSXR1000,Scooter,Gasoline,Manual,Blue,Cavite,1109661,152,3,2025-04-29,2025-05-01
+Yamaha,R1,Naked,Gasoline,Manual,Blue,Cebu,276521,806,46,2025-04-30,2025-05-02
+Yamaha,R1,Sport,Gasoline,Manual,Blue,Cavite,1003593,460,4,2025-05-01,2025-05-03
+KTM,Ninja ZX25R,Scooter,Gasoline,Automatic,Orange,Cebu,529764,712,25,2025-05-02,2025-05-04
+Suzuki,GSXR1000,Scooter,Gasoline,Manual,Blue,Laguna,1178589,752,13,2025-05-03,2025-05-05
+Honda,CBR650R,Scooter,Gasoline,Manual,Black,Davao,481562,193,39,2025-05-04,2025-05-06
+Kawasaki,GSXR1000,Scooter,Gasoline,Automatic,Blue,Laguna,296486,990,44,2025-05-05,2025-05-07
+KTM,CBR650R,Sport,Gasoline,Automatic,Orange,Manila,506888,870,35,2025-05-06,2025-05-08
+Suzuki,Duke 790,Sport,Gasoline,Automatic,Blue,Cebu,915988,637,23,2025-05-07,2025-05-09
+KTM,GSXR1000,Naked,Gasoline,Automatic,White,Manila,990155,291,9,2025-05-08,2025-05-10
+Suzuki,Duke 790,Sport,Gasoline,Manual,White,Manila,630428,988,2,2025-05-09,2025-05-11
+Suzuki,R1,Scooter,Gasoline,Automatic,Orange,Cavite,343328,854,41,2025-05-10,2025-05-12
+Honda,R1,Naked,Gasoline,Automatic,Black,Cebu,191361,909,44,2025-05-11,2025-05-13
+Suzuki,Ninja ZX25R,Naked,Gasoline,Manual,Black,Manila,872038,492,31,2025-05-12,2025-05-14
+KTM,GSXR1000,Naked,Gasoline,Manual,Red,Davao,477172,375,44,2025-05-13,2025-05-15
+Suzuki,Duke 790,Scooter,Gasoline,Automatic,Orange,Manila,1145131,983,47,2025-05-14,2025-05-16
+Honda,CBR650R,Touring,Gasoline,Manual,Blue,Davao,694673,980,2,2025-05-15,2025-05-17
+Honda,R1,Scooter,Gasoline,Automatic,Orange,Cavite,335658,810,32,2025-05-16,2025-05-18
+KTM,R1,Sport,Gasoline,Automatic,Red,Manila,834085,294,18,2025-05-17,2025-05-19
+Yamaha,CBR650R,Sport,Gasoline,Manual,Orange,Laguna,183844,882,13,2025-05-18,2025-05-20
+Yamaha,Duke 790,Scooter,Gasoline,Manual,Orange,Cavite,915488,214,46,2025-05-19,2025-05-21
+Suzuki,Duke 790,Scooter,Gasoline,Automatic,Red,Davao,178234,685,5,2025-05-20,2025-05-22
+Kawasaki,GSXR1000,Naked,Gasoline,Automatic,Black,Cavite,554718,570,42,2025-05-21,2025-05-23
+Suzuki,GSXR1000,Scooter,Gasoline,Automatic,Blue,Manila,831993,418,44,2025-05-22,2025-05-24
+KTM,Ninja ZX25R,Naked,Gasoline,Manual,Red,Cebu,1078922,274,10,2025-05-23,2025-05-25
+KTM,R1,Sport,Gasoline,Automatic,White,Cebu,805571,256,43,2025-05-24,2025-05-26
+KTM,GSXR1000,Naked,Gasoline,Automatic,Black,Davao,908282,557,25,2025-05-25,2025-05-27
+KTM,Duke 790,Scooter,Gasoline,Automatic,White,Davao,551761,183,34,2025-05-26,2025-05-28
+KTM,CBR650R,Sport,Gasoline,Automatic,Black,Cebu,404464,960,37,2025-05-27,2025-05-29
+Honda,Duke 790,Touring,Gasoline,Automatic,Blue,Davao,634081,323,30,2025-05-28,2025-05-30
+Yamaha,R1,Naked,Gasoline,Manual,Blue,Cavite,1101911,339,7,2025-05-29,2025-05-31
+KTM,Duke 790,Sport,Gasoline,Automatic,Orange,Laguna,1148203,685,6,2025-05-30,2025-06-01
+Kawasaki,Ninja ZX25R,Naked,Gasoline,Automatic,White,Laguna,557317,596,3,2025-05-31,2025-06-02
+Kawasaki,R1,Sport,Gasoline,Automatic,Black,Cavite,1049752,868,13,2025-06-01,2025-06-03
+Kawasaki,CBR650R,Sport,Gasoline,Automatic,Blue,Laguna,397942,371,3,2025-06-02,2025-06-04
+Kawasaki,Ninja ZX25R,Naked,Gasoline,Manual,Red,Manila,417462,506,26,2025-06-03,2025-06-05
+Honda,R1,Touring,Gasoline,Manual,Blue,Cavite,430046,363,24,2025-06-04,2025-06-06
+Kawasaki,CBR650R,Sport,Gasoline,Manual,Red,Davao,501773,491,6,2025-06-05,2025-06-07
+KTM,Ninja ZX25R,Sport,Gasoline,Automatic,Black,Cavite,413478,292,43,2025-06-06,2025-06-08
+Suzuki,Ninja ZX25R,Sport,Gasoline,Automatic,Blue,Cebu,548379,684,49,2025-06-07,2025-06-09
+Kawasaki,R1,Touring,Gasoline,Manual,Blue,Davao,448863,175,42,2025-06-08,2025-06-10
+Honda,GSXR1000,Touring,Gasoline,Manual,Black,Cebu,813362,935,12,2025-06-09,2025-06-11
+Honda,Ninja ZX25R,Scooter,Gasoline,Manual,Blue,Davao,777974,734,49,2025-06-10,2025-06-12
+Kawasaki,Ninja ZX25R,Naked,Gasoline,Automatic,Red,Laguna,187449,852,36,2025-06-11,2025-06-13
+Suzuki,CBR650R,Touring,Gasoline,Automatic,Blue,Cavite,152095,813,2,2025-06-12,2025-06-14
+Kawasaki,Duke 790,Naked,Gasoline,Manual,White,Manila,710212,504,11,2025-06-13,2025-06-15
+Honda,R1,Scooter,Gasoline,Manual,Orange,Davao,700740,598,39,2025-06-14,2025-06-16
+Yamaha,R1,Naked,Gasoline,Manual,Red,Davao,167593,204,34,2025-06-15,2025-06-17
+KTM,GSXR1000,Touring,Gasoline,Automatic,White,Cebu,771252,821,26,2025-06-16,2025-06-18
+Honda,GSXR1000,Naked,Gasoline,Automatic,Black,Laguna,982473,491,18,2025-06-17,2025-06-19
+Kawasaki,R1,Touring,Gasoline,Automatic,Red,Cebu,206202,585,21,2025-06-18,2025-06-20
+KTM,GSXR1000,Naked,Gasoline,Manual,Orange,Cebu,157606,663,36,2025-06-19,2025-06-21
+Kawasaki,CBR650R,Touring,Gasoline,Manual,Orange,Laguna,198542,576,40,2025-06-20,2025-06-22
+Kawasaki,R1,Touring,Gasoline,Automatic,Black,Manila,655610,588,46,2025-06-21,2025-06-23
+Yamaha,GSXR1000,Naked,Gasoline,Manual,Black,Cebu,535433,602,44,2025-06-22,2025-06-24
+KTM,R1,Scooter,Gasoline,Automatic,Red,Cebu,704987,544,22,2025-06-23,2025-06-25
+KTM,Duke 790,Sport,Gasoline,Manual,Blue,Davao,170140,831,30,2025-06-24,2025-06-26
+Yamaha,Ninja ZX25R,Scooter,Gasoline,Manual,Black,Laguna,561799,338,43,2025-06-25,2025-06-27
+Honda,R1,Naked,Gasoline,Manual,Blue,Cavite,122674,493,30,2025-06-26,2025-06-28
+Kawasaki,Ninja ZX25R,Scooter,Gasoline,Manual,White,Manila,207572,978,8,2025-06-27,2025-06-29
+Suzuki,GSXR1000,Touring,Gasoline,Automatic,Orange,Manila,371975,238,34,2025-06-28,2025-06-30
+Kawasaki,Ninja ZX25R,Sport,Gasoline,Manual,Blue,Laguna,661462,878,47,2025-06-29,2025-07-01
+Kawasaki,R1,Naked,Gasoline,Automatic,Orange,Davao,511436,627,9,2025-06-30,2025-07-02
+Honda,Duke 790,Naked,Gasoline,Automatic,Blue,Davao,525935,760,20,2025-07-01,2025-07-03
+Kawasaki,GSXR1000,Naked,Gasoline,Automatic,White,Laguna,860296,941,40,2025-07-02,2025-07-04
+Yamaha,R1,Sport,Gasoline,Manual,Black,Davao,1181627,712,25,2025-07-03,2025-07-05
+Yamaha,GSXR1000,Touring,Gasoline,Automatic,White,Manila,1194100,435,19,2025-07-04,2025-07-06
+KTM,CBR650R,Naked,Gasoline,Automatic,Black,Manila,348614,593,5,2025-07-05,2025-07-07
+Suzuki,Ninja ZX25R,Scooter,Gasoline,Automatic,Black,Cavite,597733,948,11,2025-07-06,2025-07-08
+Kawasaki,CBR650R,Naked,Gasoline,Manual,Orange,Laguna,395617,832,15,2025-07-07,2025-07-09
+Kawasaki,R1,Naked,Gasoline,Manual,White,Cebu,1017384,987,8,2025-07-08,2025-07-10
+Honda,Duke 790,Naked,Gasoline,Automatic,Blue,Cebu,1173015,168,19,2025-07-09,2025-07-11
+Yamaha,GSXR1000,Naked,Gasoline,Manual,White,Cavite,356452,539,23,2025-07-10,2025-07-12
+Suzuki,Ninja ZX25R,Touring,Gasoline,Automatic,Orange,Cavite,171563,822,27,2025-07-11,2025-07-13
+KTM,GSXR1000,Scooter,Gasoline,Automatic,Black,Davao,831616,979,40,2025-07-12,2025-07-14
+Yamaha,R1,Touring,Gasoline,Manual,Orange,Cavite,810602,370,32,2025-07-13,2025-07-15
+KTM,GSXR1000,Scooter,Gasoline,Automatic,Red,Cavite,839495,208,26,2025-07-14,2025-07-16
+Honda,Ninja ZX25R,Naked,Gasoline,Manual,Red,Cebu,1049655,331,27,2025-07-15,2025-07-17
+Honda,R1,Sport,Gasoline,Manual,Blue,Davao,247896,275,19,2025-07-16,2025-07-18
+Kawasaki,GSXR1000,Touring,Gasoline,Automatic,Orange,Cavite,701912,792,42,2025-07-17,2025-07-19
+Suzuki,Duke 790,Sport,Gasoline,Manual,Blue,Cavite,499515,652,29,2025-07-18,2025-07-20
+KTM,R1,Touring,Gasoline,Manual,Blue,Davao,1097497,289,39,2025-07-19,2025-07-21
+Yamaha,R1,Naked,Gasoline,Automatic,Red,Laguna,110063,269,41,2025-07-20,2025-07-22
+Honda,Duke 790,Touring,Gasoline,Automatic,Blue,Davao,1119272,161,33,2025-07-21,2025-07-23
+Kawasaki,CBR650R,Naked,Gasoline,Manual,Red,Cebu,334371,457,19,2025-07-22,2025-07-24
+Kawasaki,Ninja ZX25R,Touring,Gasoline,Manual,Black,Laguna,1065976,527,37,2025-07-23,2025-07-25
+KTM,CBR650R,Naked,Gasoline,Automatic,Orange,Manila,182166,538,19,2025-07-24,2025-07-26
+Honda,GSXR1000,Naked,Gasoline,Manual,Blue,Davao,1143082,169,33,2025-07-25,2025-07-27
+Suzuki,Duke 790,Scooter,Gasoline,Manual,Red,Cebu,1077358,526,47,2025-07-26,2025-07-28
+Honda,CBR650R,Naked,Gasoline,Manual,White,Laguna,1154602,330,16,2025-07-27,2025-07-29
+KTM,R1,Scooter,Gasoline,Manual,Blue,Davao,500888,186,23,2025-07-28,2025-07-30
+KTM,GSXR1000,Naked,Gasoline,Manual,Black,Cavite,270285,544,7,2025-07-29,2025-07-31
+Honda,GSXR1000,Sport,Gasoline,Manual,Black,Davao,1179547,992,26,2025-07-30,2025-08-01
+KTM,CBR650R,Naked,Gasoline,Manual,White,Manila,500497,592,32,2025-07-31,2025-08-02
+Honda,CBR650R,Sport,Gasoline,Automatic,Red,Davao,193978,944,12,2025-08-01,2025-08-03
+Yamaha,Duke 790,Sport,Gasoline,Automatic,Blue,Laguna,183864,143,8,2025-08-02,2025-08-04
+Honda,Ninja ZX25R,Naked,Gasoline,Automatic,Red,Laguna,1111259,489,5,2025-08-03,2025-08-05
+Honda,CBR650R,Sport,Gasoline,Automatic,Black,Davao,1016114,424,42,2025-08-04,2025-08-06
+KTM,CBR650R,Scooter,Gasoline,Automatic,Red,Laguna,474295,131,28,2025-08-05,2025-08-07
+KTM,R1,Touring,Gasoline,Manual,Black,Cavite,699674,885,5,2025-08-06,2025-08-08
+Kawasaki,GSXR1000,Naked,Gasoline,Manual,Red,Davao,528648,552,49,2025-08-07,2025-08-09
+Kawasaki,Ninja ZX25R,Sport,Gasoline,Manual,White,Cavite,685151,241,26,2025-08-08,2025-08-10
+Yamaha,R1,Naked,Gasoline,Manual,Orange,Cavite,420435,704,5,2025-08-09,2025-08-11
+Kawasaki,Duke 790,Scooter,Gasoline,Automatic,White,Cebu,205659,631,22,2025-08-10,2025-08-12
+Honda,Duke 790,Naked,Gasoline,Manual,White,Davao,1135811,670,15,2025-08-11,2025-08-13
+KTM,CBR650R,Naked,Gasoline,Manual,Orange,Laguna,1191288,830,13,2025-08-12,2025-08-14
+Kawasaki,CBR650R,Sport,Gasoline,Automatic,Orange,Cavite,842178,449,28,2025-08-13,2025-08-15
+Kawasaki,Duke 790,Scooter,Gasoline,Manual,Blue,Cebu,205849,179,33,2025-08-14,2025-08-16
+Yamaha,CBR650R,Touring,Gasoline,Manual,Blue,Davao,1104903,902,43,2025-08-15,2025-08-17
+Yamaha,Ninja ZX25R,Touring,Gasoline,Automatic,White,Davao,335493,166,23,2025-08-16,2025-08-18
+Honda,CBR650R,Sport,Gasoline,Manual,White,Manila,684111,421,33,2025-08-17,2025-08-19
+KTM,GSXR1000,Naked,Gasoline,Manual,Black,Manila,112230,355,43,2025-08-18,2025-08-20
+Yamaha,CBR650R,Sport,Gasoline,Manual,Black,Cavite,426717,577,18,2025-08-19,2025-08-21
+Kawasaki,R1,Sport,Gasoline,Manual,Blue,Manila,827948,518,30,2025-08-20,2025-08-22
+KTM,Ninja ZX25R,Sport,Gasoline,Manual,Blue,Cavite,542092,646,26,2025-08-21,2025-08-23
+KTM,R1,Naked,Gasoline,Automatic,Black,Laguna,382788,482,16,2025-08-22,2025-08-24
+Kawasaki,R1,Scooter,Gasoline,Automatic,Black,Cavite,911635,568,13,2025-08-23,2025-08-25
+Yamaha,GSXR1000,Sport,Gasoline,Automatic,Red,Manila,727534,252,39,2025-08-24,2025-08-26
+Kawasaki,Ninja ZX25R,Naked,Gasoline,Automatic,Red,Laguna,311414,815,33,2025-08-25,2025-08-27
+KTM,Ninja ZX25R,Scooter,Gasoline,Automatic,Black,Manila,336812,529,26,2025-08-26,2025-08-28
+Suzuki,Ninja ZX25R,Sport,Gasoline,Automatic,Red,Cavite,384958,516,48,2025-08-27,2025-08-29
+Suzuki,Ninja ZX25R,Touring,Gasoline,Manual,Orange,Cebu,250956,317,1,2025-08-28,2025-08-30
+Honda,Ninja ZX25R,Scooter,Gasoline,Automatic,Blue,Davao,935754,728,49,2025-08-29,2025-08-31
+Kawasaki,GSXR1000,Sport,Gasoline,Automatic,Blue,Manila,101650,867,38,2025-08-30,2025-09-01
+Kawasaki,CBR650R,Scooter,Gasoline,Manual,Black,Cavite,1006694,202,2,2025-08-31,2025-09-02
+Honda,R1,Scooter,Gasoline,Manual,White,Laguna,896141,209,49,2025-09-01,2025-09-03
+Honda,Ninja ZX25R,Scooter,Gasoline,Automatic,Black,Manila,322037,154,6,2025-09-02,2025-09-04
+Honda,CBR650R,Scooter,Gasoline,Manual,Red,Manila,286251,849,46,2025-09-03,2025-09-05
+KTM,CBR650R,Scooter,Gasoline,Automatic,White,Davao,614231,173,38,2025-09-04,2025-09-06
+Kawasaki,R1,Scooter,Gasoline,Manual,Red,Cavite,101042,901,42,2025-09-05,2025-09-07
+KTM,GSXR1000,Sport,Gasoline,Automatic,Orange,Cebu,910326,269,24,2025-09-06,2025-09-08
+Honda,Duke 790,Touring,Gasoline,Manual,Red,Laguna,1058582,193,18,2025-09-07,2025-09-09
+Kawasaki,Duke 790,Naked,Gasoline,Manual,Orange,Cavite,398903,182,27,2025-09-08,2025-09-10
+KTM,CBR650R,Scooter,Gasoline,Automatic,Orange,Laguna,974801,821,41,2025-09-09,2025-09-11
+KTM,R1,Naked,Gasoline,Automatic,Red,Manila,894811,698,8,2025-09-10,2025-09-12
+Honda,Duke 790,Sport,Gasoline,Automatic,Red,Davao,462811,603,28,2025-09-11,2025-09-13
+Kawasaki,CBR650R,Scooter,Gasoline,Automatic,Orange,Davao,581691,944,10,2025-09-12,2025-09-14
+Honda,GSXR1000,Touring,Gasoline,Automatic,White,Cebu,1088314,569,17,2025-09-13,2025-09-15
+Kawasaki,Duke 790,Naked,Gasoline,Manual,Orange,Davao,294304,420,29,2025-09-14,2025-09-16
+Suzuki,CBR650R,Scooter,Gasoline,Automatic,Blue,Manila,476178,802,6,2025-09-15,2025-09-17
+Yamaha,CBR650R,Sport,Gasoline,Automatic,Orange,Cebu,518963,295,14,2025-09-16,2025-09-18
+Yamaha,Ninja ZX25R,Touring,Gasoline,Manual,White,Cavite,991612,699,22,2025-09-17,2025-09-19
+Yamaha,GSXR1000,Naked,Gasoline,Manual,Blue,Davao,394493,271,6,2025-09-18,2025-09-20
+Honda,Ninja ZX25R,Naked,Gasoline,Automatic,Black,Cebu,281904,608,26,2025-09-19,2025-09-21
+Suzuki,R1,Scooter,Gasoline,Manual,Black,Manila,791716,430,39,2025-09-20,2025-09-22
+Kawasaki,Ninja ZX25R,Touring,Gasoline,Manual,White,Laguna,750105,797,12,2025-09-21,2025-09-23
+KTM,Ninja ZX25R,Touring,Gasoline,Automatic,Orange,Laguna,85730,777,35,2025-09-22,2025-09-24
+Kawasaki,Duke 790,Touring,Gasoline,Manual,Red,Manila,818471,970,14,2025-09-23,2025-09-25
+KTM,CBR650R,Touring,Gasoline,Manual,White,Manila,1147599,733,22,2025-09-24,2025-09-26
+Kawasaki,GSXR1000,Sport,Gasoline,Automatic,Blue,Laguna,425430,570,23,2025-09-25,2025-09-27
+Suzuki,Ninja ZX25R,Touring,Gasoline,Automatic,Blue,Cebu,908411,345,48,2025-09-26,2025-09-28
+KTM,GSXR1000,Naked,Gasoline,Manual,Black,Laguna,488213,679,7,2025-09-27,2025-09-29
+Honda,Ninja ZX25R,Naked,Gasoline,Manual,Blue,Manila,780399,928,40,2025-09-28,2025-09-30
+Kawasaki,R1,Sport,Gasoline,Automatic,White,Davao,100923,502,25,2025-09-29,2025-10-01
+Kawasaki,Ninja ZX25R,Naked,Gasoline,Manual,Blue,Cavite,927405,744,13,2025-09-30,2025-10-02
+KTM,Duke 790,Naked,Gasoline,Manual,White,Davao,274795,390,21,2025-10-01,2025-10-03
+Honda,CBR650R,Touring,Gasoline,Manual,Red,Davao,908854,219,41,2025-10-02,2025-10-04
+Honda,R1,Naked,Gasoline,Automatic,Black,Manila,313462,386,10,2025-10-03,2025-10-05
+Suzuki,Ninja ZX25R,Sport,Gasoline,Manual,Blue,Laguna,131413,949,9,2025-10-04,2025-10-06
+Honda,GSXR1000,Touring,Gasoline,Manual,White,Cebu,968916,195,15,2025-10-05,2025-10-07
+Honda,R1,Scooter,Gasoline,Automatic,Orange,Davao,633044,343,2,2025-10-06,2025-10-08
+Honda,R1,Touring,Gasoline,Manual,Black,Laguna,490226,657,25,2025-10-07,2025-10-09
+Yamaha,Ninja ZX25R,Sport,Gasoline,Manual,Red,Cebu,260074,216,13,2025-10-08,2025-10-10
+Suzuki,R1,Touring,Gasoline,Automatic,White,Davao,736735,251,34,2025-10-09,2025-10-11
+Kawasaki,GSXR1000,Touring,Gasoline,Automatic,Red,Cebu,888524,204,34,2025-10-10,2025-10-12
+KTM,R1,Sport,Gasoline,Automatic,Red,Laguna,211562,948,35,2025-10-11,2025-10-13
+Kawasaki,GSXR1000,Touring,Gasoline,Automatic,Blue,Cavite,1132305,362,38,2025-10-12,2025-10-14
+Suzuki,Ninja ZX25R,Sport,Gasoline,Manual,Blue,Laguna,722510,496,3,2025-10-13,2025-10-15
+KTM,CBR650R,Sport,Gasoline,Manual,White,Manila,688148,610,42,2025-10-14,2025-10-16
+Suzuki,R1,Scooter,Gasoline,Automatic,Orange,Cebu,338360,818,6,2025-10-15,2025-10-17
+Honda,CBR650R,Naked,Gasoline,Automatic,White,Cavite,439014,149,48,2025-10-16,2025-10-18
+KTM,GSXR1000,Naked,Gasoline,Manual,Orange,Cebu,1149974,280,49,2025-10-17,2025-10-19
+Honda,R1,Touring,Gasoline,Automatic,Red,Cebu,376794,641,19,2025-10-18,2025-10-20
+Kawasaki,Duke 790,Touring,Gasoline,Manual,Black,Davao,708177,756,3,2025-10-19,2025-10-21
+Kawasaki,CBR650R,Scooter,Gasoline,Automatic,White,Manila,440306,913,18,2025-10-20,2025-10-22
+KTM,R1,Scooter,Gasoline,Manual,White,Cebu,707122,654,39,2025-10-21,2025-10-23
+KTM,CBR650R,Scooter,Gasoline,Automatic,Orange,Laguna,598490,834,9,2025-10-22,2025-10-24
+Suzuki,R1,Sport,Gasoline,Automatic,Red,Laguna,633608,181,12,2025-10-23,2025-10-25
+Suzuki,Ninja ZX25R,Scooter,Gasoline,Manual,Red,Davao,543092,729,5,2025-10-24,2025-10-26
+Honda,CBR650R,Scooter,Gasoline,Automatic,Orange,Manila,114924,143,3,2025-10-25,2025-10-27
+KTM,Duke 790,Touring,Gasoline,Manual,Red,Manila,775385,508,11,2025-10-26,2025-10-28
+Kawasaki,Duke 790,Scooter,Gasoline,Manual,Blue,Laguna,1130735,989,30,2025-10-27,2025-10-29
+Suzuki,GSXR1000,Sport,Gasoline,Manual,Black,Cavite,653228,317,4,2025-10-28,2025-10-30
+Suzuki,R1,Sport,Gasoline,Manual,White,Davao,550192,361,5,2025-10-29,2025-10-31
+Kawasaki,CBR650R,Touring,Gasoline,Manual,Black,Davao,520420,511,1,2025-10-30,2025-11-01
+Suzuki,GSXR1000,Scooter,Gasoline,Automatic,White,Laguna,742132,550,27,2025-10-31,2025-11-02
+Honda,CBR650R,Scooter,Gasoline,Automatic,Blue,Laguna,845328,401,28,2025-11-01,2025-11-03
+KTM,R1,Sport,Gasoline,Manual,Red,Cavite,809115,351,29,2025-11-02,2025-11-04
+Kawasaki,Duke 790,Scooter,Gasoline,Automatic,Orange,Cavite,234536,869,18,2025-11-03,2025-11-05
+KTM,Ninja ZX25R,Scooter,Gasoline,Manual,Blue,Manila,655425,676,12,2025-11-04,2025-11-06
+Suzuki,Duke 790,Scooter,Gasoline,Automatic,Black,Davao,503448,447,13,2025-11-05,2025-11-07
+Suzuki,GSXR1000,Naked,Gasoline,Automatic,Orange,Davao,927929,277,41,2025-11-06,2025-11-08
+Kawasaki,Ninja ZX25R,Touring,Gasoline,Automatic,Red,Laguna,581233,763,2,2025-11-07,2025-11-09
+Honda,GSXR1000,Naked,Gasoline,Automatic,Blue,Manila,704773,361,37,2025-11-08,2025-11-10
+Yamaha,R1,Touring,Gasoline,Manual,Orange,Davao,1082021,179,45,2025-11-09,2025-11-11
+Kawasaki,Ninja ZX25R,Sport,Gasoline,Manual,Blue,Manila,80901,560,16,2025-11-10,2025-11-12
+Yamaha,GSXR1000,Scooter,Gasoline,Automatic,Blue,Manila,167980,808,48,2025-11-11,2025-11-13
+Yamaha,R1,Touring,Gasoline,Automatic,Red,Laguna,869313,233,24,2025-11-12,2025-11-14
+Honda,Duke 790,Naked,Gasoline,Manual,White,Manila,372007,990,35,2025-11-13,2025-11-15
+Yamaha,R1,Scooter,Gasoline,Automatic,Orange,Cavite,846722,308,22,2025-11-14,2025-11-16
+Yamaha,CBR650R,Sport,Gasoline,Manual,Red,Cavite,478838,492,36,2025-11-15,2025-11-17
+Honda,R1,Touring,Gasoline,Manual,Blue,Cebu,595956,322,11,2025-11-16,2025-11-18
+Yamaha,R1,Touring,Gasoline,Manual,Red,Laguna,567063,495,46,2025-11-17,2025-11-19
+Yamaha,CBR650R,Touring,Gasoline,Automatic,White,Cebu,806546,497,29,2025-11-18,2025-11-20
+Yamaha,GSXR1000,Scooter,Gasoline,Manual,Orange,Cavite,911633,621,35,2025-11-19,2025-11-21
+Kawasaki,GSXR1000,Naked,Gasoline,Automatic,White,Cebu,331839,723,48,2025-11-20,2025-11-22
+Kawasaki,R1,Naked,Gasoline,Manual,Black,Laguna,1105264,325,15,2025-11-21,2025-11-23
+Kawasaki,CBR650R,Touring,Gasoline,Automatic,Orange,Laguna,676860,973,31,2025-11-22,2025-11-24
+Honda,CBR650R,Sport,Gasoline,Automatic,White,Manila,916642,633,42,2025-11-23,2025-11-25
+Suzuki,Duke 790,Sport,Gasoline,Automatic,Blue,Davao,467773,446,41,2025-11-24,2025-11-26
+Yamaha,GSXR1000,Naked,Gasoline,Manual,Orange,Manila,102499,399,43,2025-11-25,2025-11-27
+Yamaha,Ninja ZX25R,Sport,Gasoline,Manual,Orange,Laguna,706840,335,16,2025-11-26,2025-11-28
+Honda,GSXR1000,Naked,Gasoline,Automatic,Red,Cavite,524844,628,10,2025-11-27,2025-11-29
+Yamaha,GSXR1000,Touring,Gasoline,Automatic,Blue,Cavite,566525,242,49,2025-11-28,2025-11-30
+Kawasaki,Duke 790,Naked,Gasoline,Automatic,Black,Manila,951905,827,32,2025-11-29,2025-12-01
+Suzuki,Ninja ZX25R,Naked,Gasoline,Manual,White,Laguna,223704,678,2,2025-11-30,2025-12-02
+KTM,Duke 790,Touring,Gasoline,Manual,Red,Cavite,765967,166,24,2025-12-01,2025-12-03
+Yamaha,Ninja ZX25R,Sport,Gasoline,Manual,White,Laguna,145756,439,23,2025-12-02,2025-12-04
+Kawasaki,R1,Naked,Gasoline,Manual,Black,Cavite,520210,912,2,2025-12-03,2025-12-05
+KTM,Ninja ZX25R,Naked,Gasoline,Automatic,Black,Laguna,600082,453,38,2025-12-04,2025-12-06
+Suzuki,Duke 790,Touring,Gasoline,Automatic,Orange,Cebu,379488,141,31,2025-12-05,2025-12-07
+KTM,GSXR1000,Sport,Gasoline,Manual,Black,Laguna,1123361,407,40,2025-12-06,2025-12-08
+Kawasaki,Ninja ZX25R,Naked,Gasoline,Manual,White,Laguna,163791,382,26,2025-12-07,2025-12-09
+KTM,Ninja ZX25R,Touring,Gasoline,Automatic,Blue,Manila,783335,699,29,2025-12-08,2025-12-10
+Honda,CBR650R,Naked,Gasoline,Manual,Blue,Cebu,513797,698,3,2025-12-09,2025-12-11
+KTM,GSXR1000,Scooter,Gasoline,Manual,Orange,Davao,1068793,736,14,2025-12-10,2025-12-12
+Yamaha,R1,Touring,Gasoline,Manual,White,Manila,880607,143,25,2025-12-11,2025-12-13
+Yamaha,Duke 790,Sport,Gasoline,Manual,White,Davao,217263,653,48,2025-12-12,2025-12-14
+Honda,R1,Sport,Gasoline,Manual,Black,Cavite,425578,961,1,2025-12-13,2025-12-15
+Kawasaki,GSXR1000,Sport,Gasoline,Manual,White,Davao,982153,547,3,2025-12-14,2025-12-16
+Yamaha,Ninja ZX25R,Sport,Gasoline,Automatic,Red,Laguna,127645,590,26,2025-12-15,2025-12-17
+Suzuki,Ninja ZX25R,Naked,Gasoline,Manual,Black,Davao,319608,497,18,2025-12-16,2025-12-18
+Yamaha,GSXR1000,Naked,Gasoline,Manual,Red,Manila,627571,882,9,2025-12-17,2025-12-19
+Yamaha,Ninja ZX25R,Sport,Gasoline,Automatic,Orange,Manila,429115,887,38,2025-12-18,2025-12-20
+Kawasaki,Ninja ZX25R,Sport,Gasoline,Automatic,Blue,Davao,182780,205,23,2025-12-19,2025-12-21
+KTM,Ninja ZX25R,Sport,Gasoline,Automatic,Orange,Manila,897166,675,21,2025-12-20,2025-12-22
+Yamaha,Duke 790,Naked,Gasoline,Manual,Blue,Manila,1129091,672,1,2025-12-21,2025-12-23
+Honda,Duke 790,Sport,Gasoline,Automatic,Orange,Davao,933159,548,21,2025-12-22,2025-12-24
+KTM,CBR650R,Sport,Gasoline,Manual,White,Cebu,975596,553,27,2025-12-23,2025-12-25
+Suzuki,R1,Scooter,Gasoline,Manual,Red,Cebu,413977,512,42,2025-12-24,2025-12-26
+Kawasaki,GSXR1000,Scooter,Gasoline,Manual,Blue,Cavite,663043,833,6,2025-12-25,2025-12-27
+Suzuki,GSXR1000,Sport,Gasoline,Automatic,Black,Manila,588175,794,44,2025-12-26,2025-12-28
+KTM,GSXR1000,Touring,Gasoline,Automatic,Red,Davao,176502,328,36,2025-12-27,2025-12-29
+KTM,CBR650R,Sport,Gasoline,Automatic,Black,Manila,670611,320,28,2025-12-28,2025-12-30
+KTM,Duke 790,Scooter,Gasoline,Automatic,Red,Laguna,512206,852,45,2025-12-29,2025-12-31
+Suzuki,CBR650R,Touring,Gasoline,Automatic,Red,Manila,817902,409,17,2025-12-30,2026-01-01
+KTM,GSXR1000,Touring,Gasoline,Manual,Orange,Manila,771804,320,40,2025-12-31,2026-01-02
+Suzuki,R1,Sport,Gasoline,Manual,Blue,Cebu,508556,431,3,2026-01-01,2026-01-03
+KTM,Ninja ZX25R,Scooter,Gasoline,Manual,Blue,Davao,415468,788,12,2026-01-02,2026-01-04
+Honda,Duke 790,Scooter,Gasoline,Manual,Red,Manila,560350,138,39,2026-01-03,2026-01-05
+KTM,Duke 790,Touring,Gasoline,Automatic,White,Cebu,576232,961,12,2026-01-04,2026-01-06
+Suzuki,CBR650R,Sport,Gasoline,Automatic,White,Cavite,611821,270,2,2026-01-05,2026-01-07
+Yamaha,Duke 790,Naked,Gasoline,Manual,Black,Cebu,955817,181,46,2026-01-06,2026-01-08
+KTM,GSXR1000,Naked,Gasoline,Automatic,Black,Cebu,1046540,847,22,2026-01-07,2026-01-09
+Yamaha,GSXR1000,Scooter,Gasoline,Automatic,Orange,Cebu,330231,904,23,2026-01-08,2026-01-10
+Honda,CBR650R,Naked,Gasoline,Manual,Red,Manila,1141516,334,30,2026-01-09,2026-01-11
+Kawasaki,GSXR1000,Scooter,Gasoline,Manual,Black,Manila,460171,653,5,2026-01-10,2026-01-12
+Honda,R1,Scooter,Gasoline,Automatic,Black,Cavite,621220,922,9,2026-01-11,2026-01-13
+KTM,CBR650R,Scooter,Gasoline,Automatic,Red,Laguna,530043,468,21,2026-01-12,2026-01-14
+Yamaha,R1,Naked,Gasoline,Manual,Orange,Laguna,1058935,839,11,2026-01-13,2026-01-15
+Yamaha,Ninja ZX25R,Scooter,Gasoline,Manual,Black,Laguna,1153224,735,5,2026-01-14,2026-01-16
+Suzuki,R1,Touring,Gasoline,Manual,Orange,Cavite,1110451,403,35,2026-01-15,2026-01-17
+Yamaha,Ninja ZX25R,Sport,Gasoline,Automatic,Blue,Laguna,112966,333,27,2026-01-16,2026-01-18
+Suzuki,Ninja ZX25R,Sport,Gasoline,Manual,Orange,Laguna,500993,765,49,2026-01-17,2026-01-19
+Kawasaki,R1,Scooter,Gasoline,Manual,White,Cebu,243639,459,2,2026-01-18,2026-01-20
+KTM,CBR650R,Sport,Gasoline,Automatic,White,Manila,326331,412,24,2026-01-19,2026-01-21
+Suzuki,GSXR1000,Naked,Gasoline,Automatic,Orange,Manila,1014678,376,31,2026-01-20,2026-01-22
+Kawasaki,GSXR1000,Naked,Gasoline,Automatic,White,Cebu,1171174,389,33,2026-01-21,2026-01-23
+Yamaha,Ninja ZX25R,Sport,Gasoline,Automatic,Blue,Cebu,270271,395,39,2026-01-22,2026-01-24
+Yamaha,Ninja ZX25R,Naked,Gasoline,Automatic,Red,Cebu,487014,824,30,2026-01-23,2026-01-25
+Kawasaki,CBR650R,Sport,Gasoline,Manual,White,Manila,1062868,543,46,2026-01-24,2026-01-26
+Yamaha,Duke 790,Sport,Gasoline,Manual,White,Laguna,927516,850,37,2026-01-25,2026-01-27
+Kawasaki,R1,Sport,Gasoline,Automatic,Orange,Cebu,779597,919,28,2026-01-26,2026-01-28
+Suzuki,Ninja ZX25R,Scooter,Gasoline,Automatic,Blue,Cavite,735538,335,31,2026-01-27,2026-01-29
+Suzuki,GSXR1000,Sport,Gasoline,Automatic,Red,Cebu,328004,489,11,2026-01-28,2026-01-30
+Kawasaki,CBR650R,Scooter,Gasoline,Automatic,Orange,Davao,1083510,200,23,2026-01-29,2026-01-31
+Suzuki,R1,Sport,Gasoline,Automatic,Orange,Cebu,97118,784,2,2026-01-30,2026-02-01
+Suzuki,CBR650R,Sport,Gasoline,Manual,Blue,Manila,1151192,445,40,2026-01-31,2026-02-02
+Suzuki,R1,Sport,Gasoline,Manual,Red,Cebu,211870,849,41,2026-02-01,2026-02-03
+Honda,R1,Naked,Gasoline,Manual,Blue,Davao,82795,557,27,2026-02-02,2026-02-04
+KTM,Ninja ZX25R,Scooter,Gasoline,Manual,Red,Cavite,867163,233,35,2026-02-03,2026-02-05
+Yamaha,CBR650R,Scooter,Gasoline,Automatic,Blue,Laguna,239094,765,2,2026-02-04,2026-02-06
+Honda,CBR650R,Sport,Gasoline,Manual,Orange,Cebu,343749,646,39,2026-02-05,2026-02-07
+Suzuki,GSXR1000,Sport,Gasoline,Automatic,Orange,Davao,844601,171,37,2026-02-06,2026-02-08
+Kawasaki,GSXR1000,Naked,Gasoline,Automatic,Black,Davao,1172706,503,21,2026-02-07,2026-02-09
+Suzuki,Ninja ZX25R,Naked,Gasoline,Automatic,White,Cavite,1026769,951,5,2026-02-08,2026-02-10
+KTM,Ninja ZX25R,Naked,Gasoline,Manual,Blue,Manila,243402,220,45,2026-02-09,2026-02-11
+Suzuki,Duke 790,Scooter,Gasoline,Automatic,Black,Cebu,934901,227,21,2026-02-10,2026-02-12
+Kawasaki,GSXR1000,Scooter,Gasoline,Manual,White,Davao,499007,978,29,2026-02-11,2026-02-13
+KTM,R1,Scooter,Gasoline,Manual,Blue,Cavite,303034,270,20,2026-02-12,2026-02-14
+Suzuki,CBR650R,Sport,Gasoline,Automatic,Red,Laguna,589394,151,38,2026-02-13,2026-02-15
+KTM,Ninja ZX25R,Scooter,Gasoline,Automatic,White,Davao,624061,856,20,2026-02-14,2026-02-16
+Yamaha,CBR650R,Touring,Gasoline,Automatic,Orange,Cavite,870671,654,25,2026-02-15,2026-02-17
+Yamaha,CBR650R,Touring,Gasoline,Manual,Black,Manila,363007,803,2,2026-02-16,2026-02-18
+Suzuki,Duke 790,Naked,Gasoline,Automatic,White,Manila,393559,206,32,2026-02-17,2026-02-19
+KTM,GSXR1000,Scooter,Gasoline,Manual,White,Davao,148968,552,26,2026-02-18,2026-02-20
+Kawasaki,Ninja ZX25R,Touring,Gasoline,Automatic,Orange,Davao,573891,708,6,2026-02-19,2026-02-21
+Suzuki,CBR650R,Naked,Gasoline,Automatic,Blue,Cebu,664718,946,41,2026-02-20,2026-02-22
+Yamaha,Ninja ZX25R,Scooter,Gasoline,Manual,Red,Cavite,81515,603,3,2026-02-21,2026-02-23
+Yamaha,R1,Sport,Gasoline,Manual,Orange,Davao,177206,890,33,2026-02-22,2026-02-24
+Suzuki,Duke 790,Touring,Gasoline,Manual,Red,Cebu,325282,286,1,2026-02-23,2026-02-25
+KTM,R1,Sport,Gasoline,Manual,Blue,Cebu,487821,963,5,2026-02-24,2026-02-26
+Yamaha,Ninja ZX25R,Scooter,Gasoline,Manual,White,Davao,922672,526,13,2026-02-25,2026-02-27
+KTM,Ninja ZX25R,Touring,Gasoline,Manual,Red,Manila,85586,632,19,2026-02-26,2026-02-28
+Yamaha,GSXR1000,Scooter,Gasoline,Automatic,Black,Cavite,1098725,162,12,2026-02-27,2026-03-01
+Yamaha,CBR650R,Sport,Gasoline,Automatic,Black,Cavite,988806,635,48,2026-02-28,2026-03-02
+Honda,CBR650R,Touring,Gasoline,Manual,Orange,Manila,849565,517,25,2026-03-01,2026-03-03
+Yamaha,R1,Sport,Gasoline,Automatic,Blue,Davao,624999,837,35,2026-03-02,2026-03-04
+Kawasaki,Duke 790,Scooter,Gasoline,Manual,Orange,Cavite,100039,618,12,2026-03-03,2026-03-05
+Suzuki,CBR650R,Scooter,Gasoline,Automatic,Orange,Davao,286555,324,30,2026-03-04,2026-03-06
+Suzuki,GSXR1000,Sport,Gasoline,Automatic,Orange,Davao,1078899,379,5,2026-03-05,2026-03-07
+KTM,R1,Touring,Gasoline,Manual,Black,Cebu,81577,303,34,2026-03-06,2026-03-08
+Yamaha,R1,Sport,Gasoline,Manual,Black,Manila,187792,671,22,2026-03-07,2026-03-09
+Kawasaki,GSXR1000,Scooter,Gasoline,Manual,Orange,Davao,1025854,718,39,2026-03-08,2026-03-10
+KTM,Duke 790,Sport,Gasoline,Automatic,Black,Laguna,1031302,513,13,2026-03-09,2026-03-11
+Honda,GSXR1000,Scooter,Gasoline,Manual,Blue,Manila,90785,522,47,2026-03-10,2026-03-12
+KTM,Duke 790,Sport,Gasoline,Automatic,Orange,Cavite,985112,856,3,2026-03-11,2026-03-13
+KTM,GSXR1000,Touring,Gasoline,Manual,Black,Cebu,928389,282,20,2026-03-12,2026-03-14
+Yamaha,GSXR1000,Touring,Gasoline,Automatic,Red,Cavite,938326,128,31,2026-03-13,2026-03-15
+Honda,Ninja ZX25R,Sport,Gasoline,Automatic,Orange,Cavite,230653,291,5,2026-03-14,2026-03-16
+KTM,R1,Sport,Gasoline,Manual,Orange,Manila,397336,592,24,2026-03-15,2026-03-17
+Kawasaki,GSXR1000,Touring,Gasoline,Automatic,Blue,Cavite,343606,533,40,2026-03-16,2026-03-18
+Kawasaki,GSXR1000,Scooter,Gasoline,Automatic,White,Davao,470992,536,33,2026-03-17,2026-03-19
+Suzuki,CBR650R,Touring,Gasoline,Manual,White,Cavite,1013015,328,8,2026-03-18,2026-03-20
+Honda,R1,Scooter,Gasoline,Automatic,Blue,Cebu,304737,318,24,2026-03-19,2026-03-21
+Honda,CBR650R,Sport,Gasoline,Manual,Blue,Cebu,974235,359,20,2026-03-20,2026-03-22
+Suzuki,R1,Sport,Gasoline,Manual,Blue,Laguna,723970,842,16,2026-03-21,2026-03-23
+KTM,CBR650R,Scooter,Gasoline,Manual,White,Cebu,466213,274,12,2026-03-22,2026-03-24
+Honda,GSXR1000,Sport,Gasoline,Manual,Blue,Cavite,1183036,283,13,2026-03-23,2026-03-25
+Kawasaki,GSXR1000,Scooter,Gasoline,Automatic,Black,Cebu,479437,403,45,2026-03-24,2026-03-26
+Kawasaki,Ninja ZX25R,Naked,Gasoline,Automatic,Orange,Manila,496690,940,42,2026-03-25,2026-03-27
+Yamaha,CBR650R,Touring,Gasoline,Automatic,Orange,Cebu,1103577,528,39,2026-03-26,2026-03-28
+Honda,Duke 790,Naked,Gasoline,Manual,Red,Davao,979092,802,25,2026-03-27,2026-03-29
+KTM,Ninja ZX25R,Scooter,Gasoline,Automatic,Red,Manila,232117,435,46,2026-03-28,2026-03-30
+Suzuki,CBR650R,Touring,Gasoline,Automatic,Orange,Laguna,957751,192,32,2026-03-29,2026-03-31
+Suzuki,CBR650R,Scooter,Gasoline,Manual,Black,Davao,1002426,587,24,2026-03-30,2026-04-01
+KTM,Ninja ZX25R,Touring,Gasoline,Manual,White,Cavite,758066,212,48,2026-03-31,2026-04-02
+Yamaha,GSXR1000,Touring,Gasoline,Automatic,White,Cavite,132949,341,47,2026-04-01,2026-04-03
+Suzuki,CBR650R,Touring,Gasoline,Manual,Black,Cavite,543930,125,44,2026-04-02,2026-04-04
+Honda,GSXR1000,Touring,Gasoline,Manual,White,Davao,175558,259,9,2026-04-03,2026-04-05
+Yamaha,Ninja ZX25R,Scooter,Gasoline,Manual,Blue,Davao,1089260,821,40,2026-04-04,2026-04-06
+Honda,GSXR1000,Touring,Gasoline,Manual,Orange,Davao,869148,475,23,2026-04-05,2026-04-07
+Kawasaki,R1,Touring,Gasoline,Automatic,Orange,Manila,797186,264,13,2026-04-06,2026-04-08
+Yamaha,Duke 790,Naked,Gasoline,Manual,Black,Manila,151916,742,32,2026-04-07,2026-04-09
+Suzuki,CBR650R,Sport,Gasoline,Manual,White,Cavite,852378,257,15,2026-04-08,2026-04-10
+Yamaha,Duke 790,Sport,Gasoline,Manual,Red,Cebu,493867,744,36,2026-04-09,2026-04-11
+Yamaha,GSXR1000,Naked,Gasoline,Manual,Red,Cavite,935126,302,49,2026-04-10,2026-04-12
+Yamaha,CBR650R,Naked,Gasoline,Manual,White,Laguna,1109242,934,5,2026-04-11,2026-04-13
+Yamaha,GSXR1000,Scooter,Gasoline,Manual,Red,Manila,150474,482,22,2026-04-12,2026-04-14
+Honda,R1,Scooter,Gasoline,Manual,Black,Davao,430068,504,16,2026-04-13,2026-04-15
+Kawasaki,Ninja ZX25R,Scooter,Gasoline,Manual,Black,Manila,1071921,995,41,2026-04-14,2026-04-16
+KTM,CBR650R,Naked,Gasoline,Automatic,White,Davao,806499,782,10,2026-04-15,2026-04-17
+Yamaha,R1,Naked,Gasoline,Manual,Red,Laguna,901412,574,24,2026-04-16,2026-04-18
+Suzuki,R1,Touring,Gasoline,Automatic,Black,Laguna,1183546,710,18,2026-04-17,2026-04-19
+Yamaha,CBR650R,Scooter,Gasoline,Manual,Black,Manila,721232,587,49,2026-04-18,2026-04-20
+Suzuki,GSXR1000,Scooter,Gasoline,Manual,Blue,Davao,484911,232,18,2026-04-19,2026-04-21
+Honda,R1,Scooter,Gasoline,Manual,Blue,Laguna,491012,246,7,2026-04-20,2026-04-22
+Suzuki,Duke 790,Sport,Gasoline,Manual,Black,Cavite,251277,141,4,2026-04-21,2026-04-23
+KTM,R1,Touring,Gasoline,Automatic,White,Cavite,571966,320,26,2026-04-22,2026-04-24
+Kawasaki,GSXR1000,Scooter,Gasoline,Manual,Orange,Davao,376303,451,5,2026-04-23,2026-04-25
+Suzuki,GSXR1000,Scooter,Gasoline,Manual,Orange,Manila,1140092,442,16,2026-04-24,2026-04-26
+Suzuki,Duke 790,Scooter,Gasoline,Automatic,Black,Laguna,895518,933,35,2026-04-25,2026-04-27
+Kawasaki,R1,Sport,Gasoline,Automatic,Black,Manila,263163,603,26,2026-04-26,2026-04-28
+KTM,GSXR1000,Sport,Gasoline,Manual,Black,Cavite,452339,376,18,2026-04-27,2026-04-29
+Yamaha,CBR650R,Naked,Gasoline,Automatic,White,Laguna,905169,627,29,2026-04-28,2026-04-30
+Suzuki,Ninja ZX25R,Touring,Gasoline,Automatic,Blue,Manila,351409,243,23,2026-04-29,2026-05-01
+Kawasaki,Ninja ZX25R,Naked,Gasoline,Automatic,Black,Cebu,718453,798,14,2026-04-30,2026-05-02
+Honda,Ninja ZX25R,Touring,Gasoline,Manual,Black,Davao,723789,834,15,2026-05-01,2026-05-03
+Kawasaki,R1,Sport,Gasoline,Manual,Red,Davao,574670,622,49,2026-05-02,2026-05-04
+Honda,Duke 790,Scooter,Gasoline,Manual,White,Cebu,881818,610,33,2026-05-03,2026-05-05
+KTM,GSXR1000,Naked,Gasoline,Automatic,Black,Cavite,903857,169,25,2026-05-04,2026-05-06
+Yamaha,CBR650R,Scooter,Gasoline,Manual,Red,Laguna,201635,438,21,2026-05-05,2026-05-07
+Kawasaki,CBR650R,Naked,Gasoline,Automatic,Orange,Davao,778614,303,17,2026-05-06,2026-05-08
+Suzuki,R1,Sport,Gasoline,Manual,Black,Cebu,300935,542,23,2026-05-07,2026-05-09
+KTM,Ninja ZX25R,Sport,Gasoline,Manual,Black,Cebu,1182210,680,43,2026-05-08,2026-05-10
+Kawasaki,R1,Sport,Gasoline,Automatic,Red,Cavite,1084221,907,17,2026-05-09,2026-05-11
+Suzuki,Duke 790,Naked,Gasoline,Manual,White,Cavite,783022,202,14,2026-05-10,2026-05-12
+Kawasaki,Duke 790,Touring,Gasoline,Automatic,Black,Manila,953420,450,29,2026-05-11,2026-05-13
+Honda,GSXR1000,Naked,Gasoline,Automatic,Orange,Davao,572503,814,20,2026-05-12,2026-05-14
+Kawasaki,GSXR1000,Touring,Gasoline,Manual,Black,Manila,298599,481,30,2026-05-13,2026-05-15
+Kawasaki,Duke 790,Naked,Gasoline,Automatic,Orange,Cebu,317919,540,19,2026-05-14,2026-05-16
+Kawasaki,Duke 790,Naked,Gasoline,Manual,Blue,Laguna,548668,639,39,2026-05-15,2026-05-17
+KTM,Duke 790,Sport,Gasoline,Manual,Blue,Laguna,483359,338,13,2026-05-16,2026-05-18
+Kawasaki,R1,Scooter,Gasoline,Automatic,Orange,Cavite,908416,978,18,2026-05-17,2026-05-19
+Suzuki,Duke 790,Scooter,Gasoline,Manual,White,Laguna,121505,198,23,2026-05-18,2026-05-20
+Honda,CBR650R,Touring,Gasoline,Automatic,Black,Laguna,1191275,687,46,2026-05-19,2026-05-21
+Honda,Ninja ZX25R,Scooter,Gasoline,Manual,Black,Laguna,1024461,703,33,2026-05-20,2026-05-22
+Kawasaki,Duke 790,Naked,Gasoline,Manual,Blue,Cebu,980444,633,39,2026-05-21,2026-05-23
+KTM,Ninja ZX25R,Naked,Gasoline,Manual,Orange,Laguna,234721,456,40,2026-05-22,2026-05-24
+KTM,R1,Sport,Gasoline,Manual,Black,Laguna,1090165,217,18,2026-05-23,2026-05-25
+Suzuki,Ninja ZX25R,Sport,Gasoline,Manual,Black,Laguna,901190,812,9,2026-05-24,2026-05-26
+Kawasaki,R1,Scooter,Gasoline,Automatic,White,Manila,216668,781,33,2026-05-25,2026-05-27
+Honda,CBR650R,Touring,Gasoline,Automatic,Red,Cebu,358518,643,32,2026-05-26,2026-05-28
+KTM,R1,Scooter,Gasoline,Automatic,Blue,Cavite,722974,393,17,2026-05-27,2026-05-29
+Kawasaki,R1,Scooter,Gasoline,Automatic,Blue,Manila,887461,500,19,2026-05-28,2026-05-30
+KTM,GSXR1000,Scooter,Gasoline,Automatic,Red,Davao,688269,958,27,2026-05-29,2026-05-31
+KTM,Duke 790,Scooter,Gasoline,Automatic,Black,Cebu,603472,128,6,2026-05-30,2026-06-01
+Honda,Duke 790,Naked,Gasoline,Manual,White,Cebu,486884,262,35,2026-05-31,2026-06-02
+Yamaha,CBR650R,Touring,Gasoline,Manual,White,Davao,339021,355,37,2026-06-01,2026-06-03
+Suzuki,CBR650R,Naked,Gasoline,Automatic,Blue,Davao,227032,724,34,2026-06-02,2026-06-04
+Suzuki,Duke 790,Touring,Gasoline,Automatic,White,Davao,730807,653,20,2026-06-03,2026-06-05
+Honda,GSXR1000,Sport,Gasoline,Manual,Red,Cavite,537820,176,25,2026-06-04,2026-06-06
+KTM,Duke 790,Scooter,Gasoline,Manual,Black,Laguna,969171,770,4,2026-06-05,2026-06-07
+Kawasaki,GSXR1000,Naked,Gasoline,Manual,Red,Cebu,357948,847,10,2026-06-06,2026-06-08
+KTM,CBR650R,Touring,Gasoline,Automatic,Orange,Laguna,1113237,449,10,2026-06-07,2026-06-09
+Honda,Ninja ZX25R,Sport,Gasoline,Automatic,Blue,Laguna,239204,855,24,2026-06-08,2026-06-10
+Suzuki,CBR650R,Sport,Gasoline,Automatic,White,Davao,1003953,841,21,2026-06-09,2026-06-11
+KTM,CBR650R,Scooter,Gasoline,Manual,Orange,Cavite,967935,847,11,2026-06-10,2026-06-12
+Suzuki,R1,Touring,Gasoline,Manual,White,Manila,185072,401,27,2026-06-11,2026-06-13
+Kawasaki,R1,Naked,Gasoline,Automatic,Black,Cavite,744490,660,16,2026-06-12,2026-06-14
+Suzuki,R1,Scooter,Gasoline,Automatic,Black,Laguna,169360,610,26,2026-06-13,2026-06-15
+Suzuki,R1,Naked,Gasoline,Manual,Black,Cavite,142287,640,30,2026-06-14,2026-06-16
+Yamaha,GSXR1000,Sport,Gasoline,Manual,White,Davao,787062,276,49,2026-06-15,2026-06-17
+Yamaha,Duke 790,Naked,Gasoline,Manual,Orange,Manila,772353,607,16,2026-06-16,2026-06-18
+Yamaha,Ninja ZX25R,Naked,Gasoline,Manual,Black,Davao,767235,383,7,2026-06-17,2026-06-19
+Suzuki,CBR650R,Scooter,Gasoline,Automatic,Orange,Manila,850644,448,16,2026-06-18,2026-06-20
+Honda,GSXR1000,Naked,Gasoline,Manual,White,Laguna,741414,993,35,2026-06-19,2026-06-21
+Suzuki,Ninja ZX25R,Scooter,Gasoline,Manual,Orange,Manila,310881,292,16,2026-06-20,2026-06-22
+Honda,GSXR1000,Sport,Gasoline,Manual,White,Manila,287440,812,40,2026-06-21,2026-06-23
+Honda,GSXR1000,Scooter,Gasoline,Automatic,White,Manila,633958,434,12,2026-06-22,2026-06-24
+Yamaha,CBR650R,Scooter,Gasoline,Automatic,Blue,Cavite,954820,927,35,2026-06-23,2026-06-25
+KTM,Duke 790,Touring,Gasoline,Manual,White,Cavite,848447,603,49,2026-06-24,2026-06-26
+Kawasaki,R1,Naked,Gasoline,Manual,White,Laguna,274152,180,21,2026-06-25,2026-06-27
+Yamaha,Duke 790,Sport,Gasoline,Manual,Red,Manila,683623,744,43,2026-06-26,2026-06-28
+Yamaha,CBR650R,Scooter,Gasoline,Automatic,Black,Cebu,892744,597,36,2026-06-27,2026-06-29
+KTM,CBR650R,Sport,Gasoline,Automatic,Blue,Laguna,1102660,420,48,2026-06-28,2026-06-30
+Kawasaki,CBR650R,Touring,Gasoline,Automatic,Blue,Manila,1195561,585,17,2026-06-29,2026-07-01
+Suzuki,Ninja ZX25R,Naked,Gasoline,Manual,Blue,Manila,1055112,448,32,2026-06-30,2026-07-02
+Suzuki,Duke 790,Scooter,Gasoline,Automatic,Red,Cavite,563178,938,41,2026-07-01,2026-07-03
+Yamaha,Duke 790,Naked,Gasoline,Manual,White,Laguna,635839,970,6,2026-07-02,2026-07-04
+Kawasaki,GSXR1000,Touring,Gasoline,Manual,Black,Manila,694101,265,24,2026-07-03,2026-07-05
+Yamaha,GSXR1000,Touring,Gasoline,Manual,Orange,Manila,529813,791,27,2026-07-04,2026-07-06
+Honda,GSXR1000,Sport,Gasoline,Automatic,White,Laguna,1138213,386,20,2026-07-05,2026-07-07
+Yamaha,CBR650R,Scooter,Gasoline,Manual,Red,Cebu,1033197,909,25,2026-07-06,2026-07-08
+Yamaha,Duke 790,Sport,Gasoline,Automatic,White,Laguna,1007328,544,2,2026-07-07,2026-07-09
+Suzuki,CBR650R,Touring,Gasoline,Automatic,White,Laguna,631238,868,9,2026-07-08,2026-07-10
+Suzuki,Ninja ZX25R,Naked,Gasoline,Manual,Red,Cebu,496704,365,28,2026-07-09,2026-07-11
+Suzuki,GSXR1000,Sport,Gasoline,Manual,Blue,Laguna,80215,479,38,2026-07-10,2026-07-12
+Honda,CBR650R,Sport,Gasoline,Automatic,Blue,Manila,447747,973,3,2026-07-11,2026-07-13
+Suzuki,CBR650R,Naked,Gasoline,Manual,Black,Laguna,877955,894,20,2026-07-12,2026-07-14
+Kawasaki,Ninja ZX25R,Sport,Gasoline,Automatic,Black,Cebu,935121,885,6,2026-07-13,2026-07-15
+KTM,R1,Naked,Gasoline,Manual,Blue,Davao,1152410,713,39,2026-07-14,2026-07-16
+Kawasaki,Duke 790,Scooter,Gasoline,Automatic,Orange,Laguna,1097375,304,33,2026-07-15,2026-07-17
+Kawasaki,R1,Naked,Gasoline,Automatic,White,Cavite,352544,190,1,2026-07-16,2026-07-18
+Suzuki,GSXR1000,Scooter,Gasoline,Automatic,Orange,Manila,614633,944,37,2026-07-17,2026-07-19
+KTM,CBR650R,Naked,Gasoline,Automatic,White,Manila,1162472,472,6,2026-07-18,2026-07-20
+KTM,Ninja ZX25R,Touring,Gasoline,Manual,Blue,Cavite,894661,295,45,2026-07-19,2026-07-21
+KTM,Ninja ZX25R,Touring,Gasoline,Manual,Black,Cavite,590269,598,34,2026-07-20,2026-07-22
+Honda,Duke 790,Scooter,Gasoline,Automatic,Black,Laguna,1002401,658,47,2026-07-21,2026-07-23
+Suzuki,R1,Scooter,Gasoline,Automatic,Orange,Cavite,593622,491,15,2026-07-22,2026-07-24
+KTM,Duke 790,Touring,Gasoline,Manual,Black,Davao,477783,231,45,2026-07-23,2026-07-25
+Honda,CBR650R,Scooter,Gasoline,Manual,Blue,Cebu,733936,563,26,2026-07-24,2026-07-26
+Yamaha,Duke 790,Naked,Gasoline,Manual,Orange,Cavite,979084,959,14,2026-07-25,2026-07-27
+Yamaha,Ninja ZX25R,Naked,Gasoline,Manual,White,Cavite,550455,351,7,2026-07-26,2026-07-28
+Honda,Ninja ZX25R,Touring,Gasoline,Manual,Black,Davao,748689,568,46,2026-07-27,2026-07-29
+Honda,GSXR1000,Sport,Gasoline,Manual,Red,Manila,312117,566,31,2026-07-28,2026-07-30
+Suzuki,GSXR1000,Naked,Gasoline,Automatic,Black,Manila,641340,520,24,2026-07-29,2026-07-31
+Suzuki,CBR650R,Scooter,Gasoline,Manual,White,Laguna,530985,852,31,2026-07-30,2026-08-01
+Yamaha,R1,Sport,Gasoline,Manual,Orange,Davao,126032,705,29,2026-07-31,2026-08-02
+KTM,Duke 790,Sport,Gasoline,Automatic,White,Cebu,584910,208,42,2026-08-01,2026-08-03
+Yamaha,CBR650R,Naked,Gasoline,Manual,Red,Cebu,1086225,739,32,2026-08-02,2026-08-04
+KTM,GSXR1000,Naked,Gasoline,Manual,Blue,Davao,943413,675,17,2026-08-03,2026-08-05
+KTM,Duke 790,Sport,Gasoline,Manual,Black,Cebu,703090,137,14,2026-08-04,2026-08-06
+Suzuki,GSXR1000,Sport,Gasoline,Manual,Orange,Manila,1000313,933,40,2026-08-05,2026-08-07
+Kawasaki,Duke 790,Touring,Gasoline,Manual,Blue,Cebu,509763,949,36,2026-08-06,2026-08-08
+Kawasaki,R1,Scooter,Gasoline,Automatic,White,Cebu,384962,817,48,2026-08-07,2026-08-09
+Honda,CBR650R,Touring,Gasoline,Manual,Orange,Davao,421609,617,24,2026-08-08,2026-08-10
+Suzuki,Duke 790,Naked,Gasoline,Automatic,Blue,Davao,830887,392,45,2026-08-09,2026-08-11
+KTM,Ninja ZX25R,Touring,Gasoline,Automatic,Orange,Cebu,717509,649,27,2026-08-10,2026-08-12
+Kawasaki,Ninja ZX25R,Touring,Gasoline,Manual,Red,Cavite,379477,244,25,2026-08-11,2026-08-13
+KTM,Duke 790,Touring,Gasoline,Automatic,Red,Davao,960432,477,32,2026-08-12,2026-08-14
+Kawasaki,Duke 790,Touring,Gasoline,Manual,Black,Laguna,546995,181,18,2026-08-13,2026-08-15
+Kawasaki,Duke 790,Scooter,Gasoline,Automatic,Black,Laguna,635889,164,46,2026-08-14,2026-08-16
+Kawasaki,Ninja ZX25R,Scooter,Gasoline,Automatic,Red,Manila,934378,460,18,2026-08-15,2026-08-17
+Suzuki,Ninja ZX25R,Sport,Gasoline,Manual,Orange,Cebu,708474,764,37,2026-08-16,2026-08-18
+Yamaha,Duke 790,Naked,Gasoline,Manual,Red,Cavite,929326,297,26,2026-08-17,2026-08-19
+KTM,GSXR1000,Touring,Gasoline,Manual,Black,Manila,769995,671,9,2026-08-18,2026-08-20
+Suzuki,GSXR1000,Sport,Gasoline,Manual,Red,Cebu,172850,383,35,2026-08-19,2026-08-21
+Suzuki,R1,Sport,Gasoline,Manual,Red,Davao,976197,641,8,2026-08-20,2026-08-22
+Suzuki,CBR650R,Sport,Gasoline,Automatic,Orange,Laguna,550949,854,20,2026-08-21,2026-08-23
+Suzuki,GSXR1000,Scooter,Gasoline,Automatic,Blue,Cavite,895943,647,42,2026-08-22,2026-08-24
+Suzuki,Ninja ZX25R,Touring,Gasoline,Automatic,Black,Laguna,947392,963,22,2026-08-23,2026-08-25
+Honda,GSXR1000,Touring,Gasoline,Automatic,Orange,Davao,1046325,241,19,2026-08-24,2026-08-26
+KTM,R1,Naked,Gasoline,Automatic,Red,Cebu,805527,308,30,2026-08-25,2026-08-27
+Suzuki,R1,Touring,Gasoline,Automatic,Red,Davao,563410,998,28,2026-08-26,2026-08-28
+KTM,CBR650R,Touring,Gasoline,Automatic,Blue,Davao,814172,240,35,2026-08-27,2026-08-29
+Honda,GSXR1000,Sport,Gasoline,Manual,Black,Laguna,189779,286,43,2026-08-28,2026-08-30
+Honda,Ninja ZX25R,Naked,Gasoline,Manual,Black,Cavite,1147133,703,11,2026-08-29,2026-08-31
+KTM,Ninja ZX25R,Touring,Gasoline,Automatic,White,Davao,532082,836,31,2026-08-30,2026-09-01
+Kawasaki,Duke 790,Scooter,Gasoline,Automatic,Black,Laguna,414248,667,49,2026-08-31,2026-09-02
+Yamaha,Ninja ZX25R,Touring,Gasoline,Manual,Blue,Cavite,741440,711,48,2026-09-01,2026-09-03
+Kawasaki,CBR650R,Sport,Gasoline,Manual,White,Cebu,803055,361,39,2026-09-02,2026-09-04
+Kawasaki,CBR650R,Scooter,Gasoline,Manual,White,Cebu,645369,963,36,2026-09-03,2026-09-05
+Kawasaki,Ninja ZX25R,Sport,Gasoline,Manual,Red,Manila,1001872,190,30,2026-09-04,2026-09-06
+Suzuki,Ninja ZX25R,Touring,Gasoline,Automatic,Red,Laguna,834981,194,23,2026-09-05,2026-09-07
+Honda,Duke 790,Scooter,Gasoline,Manual,Black,Cavite,461325,933,19,2026-09-06,2026-09-08
+Kawasaki,Ninja ZX25R,Naked,Gasoline,Automatic,White,Davao,893526,571,12,2026-09-07,2026-09-09
+Honda,Duke 790,Naked,Gasoline,Automatic,Red,Cebu,1043544,540,15,2026-09-08,2026-09-10
+KTM,Duke 790,Scooter,Gasoline,Automatic,Blue,Cavite,408910,656,31,2026-09-09,2026-09-11
+Yamaha,Ninja ZX25R,Scooter,Gasoline,Manual,Red,Laguna,763970,565,43,2026-09-10,2026-09-12
+KTM,R1,Sport,Gasoline,Manual,Red,Manila,685751,862,37,2026-09-11,2026-09-13
+KTM,R1,Scooter,Gasoline,Automatic,White,Cebu,553656,588,37,2026-09-12,2026-09-14
+Suzuki,Duke 790,Sport,Gasoline,Automatic,White,Cavite,1038379,520,15,2026-09-13,2026-09-15
+Yamaha,Ninja ZX25R,Touring,Gasoline,Automatic,Orange,Cavite,1154657,835,29,2026-09-14,2026-09-16
+KTM,R1,Sport,Gasoline,Manual,Blue,Cavite,1152930,675,43,2026-09-15,2026-09-17
+KTM,Ninja ZX25R,Scooter,Gasoline,Automatic,White,Laguna,697585,781,26,2026-09-16,2026-09-18
+Yamaha,Ninja ZX25R,Scooter,Gasoline,Manual,Black,Laguna,884732,681,44,2026-09-17,2026-09-19
+Yamaha,Ninja ZX25R,Touring,Gasoline,Automatic,Blue,Laguna,1192960,519,2,2026-09-18,2026-09-20
+KTM,GSXR1000,Scooter,Gasoline,Automatic,Blue,Davao,927324,450,20,2026-09-19,2026-09-21
+Yamaha,Ninja ZX25R,Scooter,Gasoline,Automatic,White,Cavite,115525,215,15,2026-09-20,2026-09-22
+KTM,GSXR1000,Naked,Gasoline,Manual,Blue,Cebu,1024036,874,4,2026-09-21,2026-09-23
+KTM,Duke 790,Naked,Gasoline,Manual,White,Laguna,86464,194,22,2026-09-22,2026-09-24
+Suzuki,R1,Touring,Gasoline,Automatic,Red,Laguna,455572,290,38,2026-09-23,2026-09-25
+Kawasaki,R1,Sport,Gasoline,Manual,Orange,Cavite,636922,766,23,2026-09-24,2026-09-26
+KTM,R1,Naked,Gasoline,Automatic,Red,Laguna,274215,338,26,2026-09-25,2026-09-27
+Honda,R1,Sport,Gasoline,Manual,White,Davao,345039,976,11,2026-09-26,2026-09-28
+Kawasaki,R1,Scooter,Gasoline,Manual,White,Davao,1047241,725,28,2026-09-27,2026-09-29
+Kawasaki,R1,Naked,Gasoline,Manual,Red,Laguna,184127,459,2,2026-09-28,2026-09-30
+Kawasaki,R1,Touring,Gasoline,Automatic,Black,Cavite,176426,888,8,2026-09-29,2026-10-01
+Suzuki,Duke 790,Touring,Gasoline,Manual,Black,Cavite,1029520,493,29,2026-09-30,2026-10-02
+KTM,Ninja ZX25R,Touring,Gasoline,Manual,Black,Cavite,1140538,985,11,2026-10-01,2026-10-03
+Suzuki,CBR650R,Naked,Gasoline,Automatic,White,Manila,113302,708,37,2026-10-02,2026-10-04
+KTM,GSXR1000,Sport,Gasoline,Automatic,Blue,Laguna,84011,801,18,2026-10-03,2026-10-05
+Suzuki,CBR650R,Scooter,Gasoline,Automatic,White,Cavite,99782,173,14,2026-10-04,2026-10-06
+Suzuki,CBR650R,Sport,Gasoline,Automatic,Blue,Davao,512941,176,10,2026-10-05,2026-10-07
+Honda,Ninja ZX25R,Sport,Gasoline,Manual,Red,Cebu,1172035,413,35,2026-10-06,2026-10-08
+Suzuki,Ninja ZX25R,Scooter,Gasoline,Manual,Orange,Cebu,691533,914,9,2026-10-07,2026-10-09
+Yamaha,Ninja ZX25R,Scooter,Gasoline,Manual,Blue,Cavite,602829,750,35,2026-10-08,2026-10-10
+Honda,R1,Naked,Gasoline,Manual,Black,Cebu,683151,363,11,2026-10-09,2026-10-11
+Suzuki,Duke 790,Naked,Gasoline,Manual,White,Cebu,989638,257,44,2026-10-10,2026-10-12
+Kawasaki,R1,Naked,Gasoline,Automatic,Red,Manila,1161345,910,12,2026-10-11,2026-10-13
+Yamaha,Duke 790,Naked,Gasoline,Manual,Black,Davao,449673,290,3,2026-10-12,2026-10-14
+Yamaha,Duke 790,Naked,Gasoline,Manual,Red,Davao,1153276,498,39,2026-10-13,2026-10-15
+Yamaha,CBR650R,Scooter,Gasoline,Manual,Orange,Manila,1073931,497,14,2026-10-14,2026-10-16
+Honda,CBR650R,Sport,Gasoline,Automatic,White,Manila,311237,929,28,2026-10-15,2026-10-17
+Suzuki,Duke 790,Naked,Gasoline,Automatic,White,Cebu,988063,602,11,2026-10-16,2026-10-18
+Suzuki,Duke 790,Naked,Gasoline,Manual,Orange,Laguna,386024,879,39,2026-10-17,2026-10-19
+Kawasaki,R1,Sport,Gasoline,Automatic,White,Cebu,194003,603,25,2026-10-18,2026-10-20
+Kawasaki,R1,Naked,Gasoline,Automatic,Blue,Manila,129589,956,21,2026-10-19,2026-10-21
+Yamaha,CBR650R,Sport,Gasoline,Automatic,Red,Davao,330606,774,10,2026-10-20,2026-10-22
+Kawasaki,Ninja ZX25R,Sport,Gasoline,Automatic,Black,Cebu,811636,715,43,2026-10-21,2026-10-23
+Honda,Duke 790,Scooter,Gasoline,Automatic,Orange,Laguna,640185,806,15,2026-10-22,2026-10-24
+Suzuki,R1,Touring,Gasoline,Automatic,Blue,Cebu,269637,759,19,2026-10-23,2026-10-25
+Yamaha,CBR650R,Scooter,Gasoline,Automatic,Black,Cavite,766290,812,48,2026-10-24,2026-10-26
+Kawasaki,R1,Touring,Gasoline,Manual,Black,Cebu,1199510,424,22,2026-10-25,2026-10-27
+Honda,Duke 790,Touring,Gasoline,Manual,Orange,Manila,660118,206,21,2026-10-26,2026-10-28
+Honda,Duke 790,Touring,Gasoline,Automatic,Blue,Davao,347673,211,44,2026-10-27,2026-10-29
+Kawasaki,GSXR1000,Naked,Gasoline,Manual,Black,Davao,436742,349,32,2026-10-28,2026-10-30
+Suzuki,Ninja ZX25R,Scooter,Gasoline,Manual,Black,Manila,837582,140,23,2026-10-29,2026-10-31
+Kawasaki,GSXR1000,Touring,Gasoline,Automatic,Blue,Cavite,162987,946,13,2026-10-30,2026-11-01
+Yamaha,CBR650R,Sport,Gasoline,Manual,White,Manila,644174,482,5,2026-10-31,2026-11-02
+Kawasaki,R1,Naked,Gasoline,Automatic,Black,Cebu,629567,287,4,2026-11-01,2026-11-03
+Honda,CBR650R,Scooter,Gasoline,Automatic,Red,Manila,511322,734,28,2026-11-02,2026-11-04
+Kawasaki,Duke 790,Touring,Gasoline,Automatic,Blue,Manila,190776,792,14,2026-11-03,2026-11-05
+Suzuki,GSXR1000,Sport,Gasoline,Manual,Black,Cavite,448444,638,8,2026-11-04,2026-11-06
+KTM,GSXR1000,Scooter,Gasoline,Manual,Orange,Cebu,290809,474,9,2026-11-05,2026-11-07
+Kawasaki,GSXR1000,Scooter,Gasoline,Manual,Red,Laguna,613285,805,35,2026-11-06,2026-11-08
+Suzuki,CBR650R,Naked,Gasoline,Manual,Black,Laguna,952143,588,37,2026-11-07,2026-11-09
+Suzuki,Duke 790,Scooter,Gasoline,Automatic,Red,Davao,645148,951,21,2026-11-08,2026-11-10
+Honda,R1,Naked,Gasoline,Automatic,Red,Manila,1056974,961,18,2026-11-09,2026-11-11
+Suzuki,R1,Touring,Gasoline,Manual,White,Davao,717506,499,33,2026-11-10,2026-11-12
+Suzuki,CBR650R,Naked,Gasoline,Automatic,Red,Cavite,602070,216,8,2026-11-11,2026-11-13
+Suzuki,GSXR1000,Sport,Gasoline,Automatic,White,Laguna,187041,305,49,2026-11-12,2026-11-14
+Suzuki,Ninja ZX25R,Naked,Gasoline,Manual,Blue,Manila,454368,867,17,2026-11-13,2026-11-15
+Yamaha,CBR650R,Sport,Gasoline,Automatic,White,Cavite,405800,425,43,2026-11-14,2026-11-16
+Yamaha,CBR650R,Naked,Gasoline,Manual,Orange,Cavite,796438,784,31,2026-11-15,2026-11-17
+Honda,Duke 790,Scooter,Gasoline,Automatic,Black,Manila,561862,916,34,2026-11-16,2026-11-18
+Kawasaki,R1,Touring,Gasoline,Manual,Blue,Cavite,1185209,313,6,2026-11-17,2026-11-19
+Suzuki,CBR650R,Sport,Gasoline,Automatic,Blue,Manila,778961,983,22,2026-11-18,2026-11-20
+Kawasaki,CBR650R,Naked,Gasoline,Automatic,Orange,Manila,1131690,986,14,2026-11-19,2026-11-21
+Kawasaki,GSXR1000,Naked,Gasoline,Manual,White,Cebu,892934,438,3,2026-11-20,2026-11-22
+Honda,GSXR1000,Naked,Gasoline,Manual,Black,Davao,129768,617,12,2026-11-21,2026-11-23
+Suzuki,Ninja ZX25R,Scooter,Gasoline,Manual,White,Cavite,1053069,252,36,2026-11-22,2026-11-24
+Suzuki,Duke 790,Scooter,Gasoline,Manual,Red,Cavite,163123,643,12,2026-11-23,2026-11-25
+KTM,Ninja ZX25R,Sport,Gasoline,Automatic,White,Cebu,246405,550,45,2026-11-24,2026-11-26
+Kawasaki,GSXR1000,Sport,Gasoline,Automatic,Blue,Cebu,83174,683,2,2026-11-25,2026-11-27
+Kawasaki,R1,Scooter,Gasoline,Manual,Black,Cebu,197769,689,2,2026-11-26,2026-11-28
+Yamaha,GSXR1000,Sport,Gasoline,Automatic,White,Laguna,377542,311,15,2026-11-27,2026-11-29
+KTM,Duke 790,Touring,Gasoline,Manual,Black,Laguna,509145,674,23,2026-11-28,2026-11-30
+Yamaha,GSXR1000,Touring,Gasoline,Manual,Black,Laguna,846868,577,29,2026-11-29,2026-12-01
+Yamaha,Duke 790,Scooter,Gasoline,Automatic,Red,Manila,676923,595,17,2026-11-30,2026-12-02
+Yamaha,Duke 790,Sport,Gasoline,Automatic,Red,Cavite,1008864,862,32,2026-12-01,2026-12-03
+Honda,Duke 790,Naked,Gasoline,Manual,Blue,Davao,847166,689,7,2026-12-02,2026-12-04
+Honda,Duke 790,Touring,Gasoline,Manual,Orange,Manila,297070,348,30,2026-12-03,2026-12-05
+Yamaha,Duke 790,Scooter,Gasoline,Manual,Black,Cavite,479017,278,28,2026-12-04,2026-12-06
+KTM,R1,Sport,Gasoline,Automatic,Orange,Cavite,1011775,684,14,2026-12-05,2026-12-07
+Kawasaki,Ninja ZX25R,Scooter,Gasoline,Automatic,Blue,Cebu,449359,475,44,2026-12-06,2026-12-08
+KTM,CBR650R,Naked,Gasoline,Automatic,Black,Cebu,954527,271,30,2026-12-07,2026-12-09
+Suzuki,Ninja ZX25R,Touring,Gasoline,Automatic,Black,Manila,927374,700,17,2026-12-08,2026-12-10
+Honda,Duke 790,Scooter,Gasoline,Manual,Orange,Cebu,223933,473,32,2026-12-09,2026-12-11
+Kawasaki,R1,Scooter,Gasoline,Manual,White,Cavite,581946,306,46,2026-12-10,2026-12-12
+Kawasaki,GSXR1000,Scooter,Gasoline,Manual,Red,Cebu,756337,761,6,2026-12-11,2026-12-13
+Suzuki,R1,Naked,Gasoline,Manual,White,Laguna,954609,303,24,2026-12-12,2026-12-14
+Suzuki,Duke 790,Scooter,Gasoline,Manual,Orange,Cebu,172172,163,6,2026-12-13,2026-12-15
+Yamaha,R1,Naked,Gasoline,Manual,Red,Cavite,750990,896,27,2026-12-14,2026-12-16
+Honda,R1,Naked,Gasoline,Automatic,White,Manila,624344,127,18,2026-12-15,2026-12-17
+Honda,Duke 790,Naked,Gasoline,Automatic,Red,Davao,1184315,188,24,2026-12-16,2026-12-18
+KTM,R1,Touring,Gasoline,Manual,Black,Cebu,128639,153,37,2026-12-17,2026-12-19
+Yamaha,CBR650R,Touring,Gasoline,Manual,White,Cavite,533054,496,24,2026-12-18,2026-12-20
+Yamaha,CBR650R,Scooter,Gasoline,Automatic,Red,Davao,519257,647,38,2026-12-19,2026-12-21
+Yamaha,R1,Scooter,Gasoline,Automatic,Red,Davao,867424,221,34,2026-12-20,2026-12-22
+Yamaha,GSXR1000,Touring,Gasoline,Automatic,Red,Laguna,676682,994,40,2026-12-21,2026-12-23
+Honda,Duke 790,Sport,Gasoline,Automatic,White,Davao,409801,566,47,2026-12-22,2026-12-24
+Honda,CBR650R,Touring,Gasoline,Manual,Blue,Cavite,893592,327,15,2026-12-23,2026-12-25
+Yamaha,GSXR1000,Naked,Gasoline,Manual,White,Cavite,262447,535,11,2026-12-24,2026-12-26
+KTM,R1,Touring,Gasoline,Manual,Orange,Cebu,428586,145,22,2026-12-25,2026-12-27
+Kawasaki,GSXR1000,Naked,Gasoline,Manual,White,Cebu,754932,675,24,2026-12-26,2026-12-28
+Kawasaki,Ninja ZX25R,Scooter,Gasoline,Manual,Red,Cebu,460069,859,1,2026-12-27,2026-12-29
+KTM,CBR650R,Sport,Gasoline,Automatic,Black,Davao,84136,226,18,2026-12-28,2026-12-30
+Yamaha,R1,Scooter,Gasoline,Manual,White,Davao,141868,170,44,2026-12-29,2026-12-31
+Honda,Duke 790,Naked,Gasoline,Automatic,White,Laguna,424407,190,12,2026-12-30,2027-01-01
+Kawasaki,R1,Naked,Gasoline,Manual,Red,Cebu,898599,727,43,2026-12-31,2027-01-02
+Suzuki,Duke 790,Naked,Gasoline,Manual,Black,Manila,190957,288,28,2027-01-01,2027-01-03
+Suzuki,R1,Sport,Gasoline,Manual,Black,Laguna,619767,235,40,2027-01-02,2027-01-04
+KTM,GSXR1000,Touring,Gasoline,Manual,Orange,Manila,199392,462,7,2027-01-03,2027-01-05
+Yamaha,GSXR1000,Scooter,Gasoline,Manual,White,Davao,740183,247,23,2027-01-04,2027-01-06
+Kawasaki,GSXR1000,Scooter,Gasoline,Automatic,Black,Laguna,860516,829,21,2027-01-05,2027-01-07
+Yamaha,Ninja ZX25R,Touring,Gasoline,Automatic,Black,Laguna,886017,571,34,2027-01-06,2027-01-08
+Kawasaki,Duke 790,Scooter,Gasoline,Automatic,Blue,Cavite,941501,735,11,2027-01-07,2027-01-09
+KTM,GSXR1000,Sport,Gasoline,Manual,Blue,Davao,345864,415,22,2027-01-08,2027-01-10
+KTM,Ninja ZX25R,Scooter,Gasoline,Manual,Black,Davao,361411,795,42,2027-01-09,2027-01-11
+Suzuki,Duke 790,Naked,Gasoline,Automatic,Orange,Laguna,765328,536,35,2027-01-10,2027-01-12
+Yamaha,R1,Touring,Gasoline,Manual,Black,Davao,395508,739,29,2027-01-11,2027-01-13
+Suzuki,Ninja ZX25R,Sport,Gasoline,Manual,Red,Laguna,496561,405,42,2027-01-12,2027-01-14
+Yamaha,CBR650R,Touring,Gasoline,Automatic,White,Cavite,131567,167,28,2027-01-13,2027-01-15
+Suzuki,Ninja ZX25R,Sport,Gasoline,Manual,Orange,Laguna,171229,610,18,2027-01-14,2027-01-16
+Honda,Ninja ZX25R,Naked,Gasoline,Automatic,Red,Davao,1059111,720,14,2027-01-15,2027-01-17
+Honda,Duke 790,Touring,Gasoline,Manual,Orange,Davao,944950,827,18,2027-01-16,2027-01-18
+Honda,R1,Scooter,Gasoline,Automatic,Red,Laguna,687132,175,28,2027-01-17,2027-01-19
+Honda,CBR650R,Sport,Gasoline,Manual,White,Laguna,719888,334,24,2027-01-18,2027-01-20
+Kawasaki,GSXR1000,Touring,Gasoline,Manual,White,Laguna,704913,250,8,2027-01-19,2027-01-21
+Honda,GSXR1000,Scooter,Gasoline,Automatic,Blue,Cebu,997999,616,42,2027-01-20,2027-01-22
+KTM,Ninja ZX25R,Touring,Gasoline,Manual,Red,Davao,911187,633,45,2027-01-21,2027-01-23
+KTM,Duke 790,Touring,Gasoline,Manual,Blue,Davao,1161900,705,8,2027-01-22,2027-01-24
+Kawasaki,Duke 790,Touring,Gasoline,Automatic,Red,Cebu,945361,901,4,2027-01-23,2027-01-25
+Honda,GSXR1000,Sport,Gasoline,Manual,Blue,Laguna,474768,382,27,2027-01-24,2027-01-26
+Honda,CBR650R,Scooter,Gasoline,Automatic,White,Cavite,131272,312,36,2027-01-25,2027-01-27
+Honda,R1,Naked,Gasoline,Manual,Orange,Laguna,509069,354,5,2027-01-26,2027-01-28
+Suzuki,CBR650R,Sport,Gasoline,Manual,Blue,Laguna,329264,313,33,2027-01-27,2027-01-29
+Yamaha,R1,Sport,Gasoline,Manual,Red,Cebu,768284,539,49,2027-01-28,2027-01-30
+Suzuki,GSXR1000,Sport,Gasoline,Manual,Red,Davao,316538,134,34,2027-01-29,2027-01-31
+Yamaha,R1,Naked,Gasoline,Automatic,White,Laguna,658963,238,30,2027-01-30,2027-02-01
+Honda,Duke 790,Scooter,Gasoline,Manual,Red,Davao,595447,200,8,2027-01-31,2027-02-02
+Honda,Ninja ZX25R,Scooter,Gasoline,Automatic,Black,Manila,233706,800,39,2027-02-01,2027-02-03
+Suzuki,Ninja ZX25R,Scooter,Gasoline,Manual,Orange,Davao,419148,626,47,2027-02-02,2027-02-04
+Suzuki,GSXR1000,Touring,Gasoline,Manual,Blue,Cavite,1053902,209,26,2027-02-03,2027-02-05
+Yamaha,Duke 790,Touring,Gasoline,Manual,Orange,Cavite,833818,173,37,2027-02-04,2027-02-06
+KTM,CBR650R,Touring,Gasoline,Manual,White,Laguna,907150,619,34,2027-02-05,2027-02-07
+Yamaha,Duke 790,Naked,Gasoline,Automatic,Blue,Davao,369014,962,7,2027-02-06,2027-02-08
+Suzuki,Ninja ZX25R,Touring,Gasoline,Automatic,Blue,Laguna,1165970,813,40,2027-02-07,2027-02-09
+Suzuki,Ninja ZX25R,Naked,Gasoline,Automatic,Black,Cebu,918489,511,28,2027-02-08,2027-02-10
+Kawasaki,Duke 790,Scooter,Gasoline,Automatic,White,Cavite,422553,513,39,2027-02-09,2027-02-11
+Suzuki,Duke 790,Touring,Gasoline,Manual,Red,Laguna,122137,342,39,2027-02-10,2027-02-12
+Kawasaki,Ninja ZX25R,Touring,Gasoline,Automatic,Black,Cebu,218925,825,28,2027-02-11,2027-02-13
+KTM,CBR650R,Sport,Gasoline,Automatic,Black,Laguna,616667,470,14,2027-02-12,2027-02-14
+Yamaha,GSXR1000,Naked,Gasoline,Manual,Orange,Davao,1013296,354,38,2027-02-13,2027-02-15
+Yamaha,GSXR1000,Scooter,Gasoline,Manual,Orange,Davao,201169,379,4,2027-02-14,2027-02-16
+Kawasaki,Duke 790,Sport,Gasoline,Manual,Orange,Davao,455233,360,42,2027-02-15,2027-02-17
+Yamaha,GSXR1000,Sport,Gasoline,Manual,Black,Davao,1060960,150,18,2027-02-16,2027-02-18
+Suzuki,Ninja ZX25R,Scooter,Gasoline,Automatic,Red,Manila,543120,708,44,2027-02-17,2027-02-19
+Honda,Ninja ZX25R,Sport,Gasoline,Automatic,Blue,Cebu,914123,385,48,2027-02-18,2027-02-20
+Kawasaki,Duke 790,Naked,Gasoline,Manual,Orange,Cebu,853815,890,25,2027-02-19,2027-02-21
+Yamaha,Duke 790,Naked,Gasoline,Manual,Red,Davao,304062,395,7,2027-02-20,2027-02-22
+Kawasaki,Duke 790,Touring,Gasoline,Manual,White,Manila,137986,247,38,2027-02-21,2027-02-23
+Kawasaki,CBR650R,Sport,Gasoline,Automatic,Orange,Davao,511978,780,28,2027-02-22,2027-02-24
+Honda,GSXR1000,Touring,Gasoline,Automatic,Blue,Manila,399348,381,5,2027-02-23,2027-02-25
+Suzuki,Duke 790,Sport,Gasoline,Manual,White,Davao,782214,780,3,2027-02-24,2027-02-26
+Kawasaki,R1,Naked,Gasoline,Manual,White,Cavite,775139,545,44,2027-02-25,2027-02-27
+Yamaha,R1,Naked,Gasoline,Automatic,Blue,Cavite,305687,383,31,2027-02-26,2027-02-28
+KTM,Ninja ZX25R,Naked,Gasoline,Manual,Orange,Laguna,922549,171,47,2027-02-27,2027-03-01
+Kawasaki,GSXR1000,Sport,Gasoline,Manual,Black,Davao,225213,987,42,2027-02-28,2027-03-02
+Kawasaki,Duke 790,Naked,Gasoline,Automatic,Blue,Cebu,744704,649,20,2027-03-01,2027-03-03
+Honda,R1,Sport,Gasoline,Manual,Blue,Laguna,95896,332,19,2027-03-02,2027-03-04
+Suzuki,GSXR1000,Touring,Gasoline,Automatic,Blue,Cavite,169353,435,48,2027-03-03,2027-03-05
+KTM,Ninja ZX25R,Sport,Gasoline,Manual,White,Davao,109813,871,11,2027-03-04,2027-03-06
+Yamaha,CBR650R,Touring,Gasoline,Manual,Red,Laguna,1194255,273,40,2027-03-05,2027-03-07
+KTM,GSXR1000,Sport,Gasoline,Automatic,Black,Davao,746041,958,3,2027-03-06,2027-03-08
+Yamaha,GSXR1000,Touring,Gasoline,Automatic,Orange,Cavite,289755,562,23,2027-03-07,2027-03-09
+Suzuki,CBR650R,Naked,Gasoline,Manual,Orange,Laguna,353541,279,7,2027-03-08,2027-03-10
+Yamaha,GSXR1000,Touring,Gasoline,Automatic,Red,Cavite,435398,802,23,2027-03-09,2027-03-11
+Honda,Ninja ZX25R,Naked,Gasoline,Manual,Blue,Manila,295705,214,7,2027-03-10,2027-03-12
+Honda,Ninja ZX25R,Naked,Gasoline,Manual,Black,Cavite,1121741,822,46,2027-03-11,2027-03-13
+Honda,CBR650R,Touring,Gasoline,Automatic,Orange,Davao,395929,954,34,2027-03-12,2027-03-14
+Honda,Duke 790,Sport,Gasoline,Manual,Orange,Cebu,132344,482,42,2027-03-13,2027-03-15
+KTM,R1,Sport,Gasoline,Manual,Blue,Cavite,850348,298,19,2027-03-14,2027-03-16
+Suzuki,Duke 790,Scooter,Gasoline,Automatic,Red,Cebu,555859,341,9,2027-03-15,2027-03-17
+Yamaha,GSXR1000,Sport,Gasoline,Automatic,Black,Manila,986814,580,48,2027-03-16,2027-03-18
+Yamaha,R1,Scooter,Gasoline,Manual,Red,Laguna,803906,900,18,2027-03-17,2027-03-19
+Honda,CBR650R,Sport,Gasoline,Automatic,Red,Laguna,538819,733,41,2027-03-18,2027-03-20
+Honda,CBR650R,Sport,Gasoline,Automatic,Black,Cebu,524874,753,48,2027-03-19,2027-03-21
+Kawasaki,R1,Naked,Gasoline,Automatic,Black,Laguna,91549,323,45,2027-03-20,2027-03-22
+Suzuki,Ninja ZX25R,Scooter,Gasoline,Automatic,Orange,Cavite,105739,956,42,2027-03-21,2027-03-23
+KTM,R1,Sport,Gasoline,Manual,Orange,Cebu,887641,610,25,2027-03-22,2027-03-24
+Yamaha,GSXR1000,Scooter,Gasoline,Manual,Black,Davao,711339,657,14,2027-03-23,2027-03-25
+Kawasaki,Ninja ZX25R,Naked,Gasoline,Manual,White,Cavite,1143692,324,44,2027-03-24,2027-03-26
+Kawasaki,CBR650R,Naked,Gasoline,Automatic,Orange,Cavite,624333,495,25,2027-03-25,2027-03-27
+Yamaha,R1,Scooter,Gasoline,Automatic,White,Cavite,1023831,977,19,2027-03-26,2027-03-28
+KTM,Duke 790,Naked,Gasoline,Automatic,Black,Davao,115709,572,39,2027-03-27,2027-03-29
+Kawasaki,Duke 790,Touring,Gasoline,Automatic,Orange,Manila,1057643,372,15,2027-03-28,2027-03-30
+Kawasaki,GSXR1000,Touring,Gasoline,Automatic,Red,Laguna,1061652,912,16,2027-03-29,2027-03-31
+Suzuki,Duke 790,Naked,Gasoline,Automatic,Black,Cebu,309167,388,27,2027-03-30,2027-04-01
+KTM,R1,Touring,Gasoline,Automatic,Blue,Manila,385063,182,40,2027-03-31,2027-04-02
+Kawasaki,R1,Sport,Gasoline,Manual,White,Cebu,949953,426,10,2027-04-01,2027-04-03
+KTM,Duke 790,Scooter,Gasoline,Manual,Black,Laguna,566121,155,4,2027-04-02,2027-04-04
+Yamaha,R1,Sport,Gasoline,Automatic,Black,Davao,1080904,622,19,2027-04-03,2027-04-05
+Honda,GSXR1000,Scooter,Gasoline,Automatic,Orange,Cavite,299222,373,28,2027-04-04,2027-04-06
+Kawasaki,Ninja ZX25R,Naked,Gasoline,Automatic,Orange,Cavite,793806,729,21,2027-04-05,2027-04-07
+Suzuki,GSXR1000,Sport,Gasoline,Manual,Orange,Davao,787788,901,47,2027-04-06,2027-04-08
+Yamaha,GSXR1000,Naked,Gasoline,Manual,Blue,Manila,1045398,395,14,2027-04-07,2027-04-09
+KTM,R1,Naked,Gasoline,Automatic,Orange,Manila,1078653,730,33,2027-04-08,2027-04-10
+Yamaha,Ninja ZX25R,Scooter,Gasoline,Automatic,Black,Cebu,872879,790,48,2027-04-09,2027-04-11
+Kawasaki,R1,Scooter,Gasoline,Manual,Orange,Davao,212371,518,10,2027-04-10,2027-04-12
+KTM,CBR650R,Scooter,Gasoline,Manual,Red,Manila,462650,921,19,2027-04-11,2027-04-13
+Honda,R1,Sport,Gasoline,Manual,Orange,Davao,1102509,626,30,2027-04-12,2027-04-14
+Yamaha,R1,Touring,Gasoline,Manual,Blue,Laguna,740354,716,22,2027-04-13,2027-04-15
+Kawasaki,R1,Scooter,Gasoline,Automatic,Red,Cavite,830774,928,3,2027-04-14,2027-04-16
+Suzuki,Ninja ZX25R,Scooter,Gasoline,Manual,Black,Cavite,862119,208,37,2027-04-15,2027-04-17
+KTM,R1,Sport,Gasoline,Manual,Black,Cavite,1004993,489,41,2027-04-16,2027-04-18
+Yamaha,Ninja ZX25R,Scooter,Gasoline,Automatic,White,Davao,433791,673,18,2027-04-17,2027-04-19
+Yamaha,Duke 790,Sport,Gasoline,Manual,Red,Davao,943787,466,11,2027-04-18,2027-04-20
+Honda,CBR650R,Naked,Gasoline,Manual,White,Cebu,196220,963,48,2027-04-19,2027-04-21
+Honda,Ninja ZX25R,Scooter,Gasoline,Manual,Red,Cavite,301421,531,2,2027-04-20,2027-04-22
+Suzuki,Duke 790,Scooter,Gasoline,Automatic,Red,Cebu,429317,549,12,2027-04-21,2027-04-23
+Suzuki,Ninja ZX25R,Naked,Gasoline,Manual,Blue,Cavite,868428,868,6,2027-04-22,2027-04-24
+Kawasaki,Ninja ZX25R,Naked,Gasoline,Automatic,White,Cebu,910819,217,43,2027-04-23,2027-04-25
+Kawasaki,CBR650R,Naked,Gasoline,Automatic,Blue,Cebu,1112469,972,40,2027-04-24,2027-04-26
+Suzuki,GSXR1000,Scooter,Gasoline,Manual,Red,Laguna,1131665,738,44,2027-04-25,2027-04-27
+Suzuki,GSXR1000,Touring,Gasoline,Manual,Black,Cebu,965259,536,29,2027-04-26,2027-04-28
+KTM,Ninja ZX25R,Touring,Gasoline,Manual,Red,Davao,700253,556,30,2027-04-27,2027-04-29
+Honda,R1,Touring,Gasoline,Manual,Blue,Cebu,685556,802,2,2027-04-28,2027-04-30
+Kawasaki,Duke 790,Scooter,Gasoline,Automatic,White,Cavite,427186,283,9,2027-04-29,2027-05-01
+Honda,R1,Naked,Gasoline,Manual,White,Cebu,317103,138,47,2027-04-30,2027-05-02
+Honda,R1,Scooter,Gasoline,Manual,Blue,Manila,769925,497,2,2027-05-01,2027-05-03
+Suzuki,Ninja ZX25R,Naked,Gasoline,Manual,White,Cavite,169242,349,29,2027-05-02,2027-05-04
+KTM,Ninja ZX25R,Scooter,Gasoline,Automatic,Orange,Manila,1127146,629,33,2027-05-03,2027-05-05
+Yamaha,Ninja ZX25R,Scooter,Gasoline,Manual,Black,Cavite,664326,197,10,2027-05-04,2027-05-06
+KTM,Ninja ZX25R,Naked,Gasoline,Manual,Black,Davao,976068,373,34,2027-05-05,2027-05-07
+KTM,GSXR1000,Touring,Gasoline,Automatic,Black,Davao,840330,635,44,2027-05-06,2027-05-08
+Honda,Ninja ZX25R,Naked,Gasoline,Automatic,White,Davao,915726,727,8,2027-05-07,2027-05-09
+KTM,GSXR1000,Sport,Gasoline,Manual,White,Manila,813375,340,37,2027-05-08,2027-05-10
+Kawasaki,GSXR1000,Sport,Gasoline,Manual,Red,Laguna,245250,726,33,2027-05-09,2027-05-11
+Honda,Ninja ZX25R,Naked,Gasoline,Manual,Red,Cavite,602820,665,47,2027-05-10,2027-05-12
+Kawasaki,CBR650R,Scooter,Gasoline,Manual,Black,Davao,342678,941,6,2027-05-11,2027-05-13
+Yamaha,Duke 790,Sport,Gasoline,Manual,Orange,Cavite,902564,344,44,2027-05-12,2027-05-14
+Honda,R1,Sport,Gasoline,Automatic,Red,Manila,378254,964,40,2027-05-13,2027-05-15
+Yamaha,GSXR1000,Scooter,Gasoline,Automatic,Red,Laguna,930012,851,45,2027-05-14,2027-05-16
+Honda,Duke 790,Scooter,Gasoline,Manual,White,Manila,126233,345,19,2027-05-15,2027-05-17
+Suzuki,CBR650R,Touring,Gasoline,Manual,Orange,Cavite,531448,513,32,2027-05-16,2027-05-18
+KTM,R1,Scooter,Gasoline,Automatic,Black,Laguna,828810,678,27,2027-05-17,2027-05-19
+Suzuki,R1,Naked,Gasoline,Manual,Red,Laguna,1083941,771,1,2027-05-18,2027-05-20
+Yamaha,GSXR1000,Naked,Gasoline,Manual,Orange,Manila,186311,166,43,2027-05-19,2027-05-21
+KTM,Ninja ZX25R,Touring,Gasoline,Manual,Orange,Davao,576246,800,33,2027-05-20,2027-05-22
+Honda,CBR650R,Sport,Gasoline,Manual,Black,Cavite,109709,997,40,2027-05-21,2027-05-23
+KTM,GSXR1000,Sport,Gasoline,Manual,Orange,Cebu,1128939,407,32,2027-05-22,2027-05-24
+Kawasaki,CBR650R,Scooter,Gasoline,Automatic,Orange,Cebu,574829,182,5,2027-05-23,2027-05-25
+KTM,Ninja ZX25R,Naked,Gasoline,Manual,Orange,Manila,476456,938,17,2027-05-24,2027-05-26
+Kawasaki,Ninja ZX25R,Sport,Gasoline,Manual,Red,Cavite,125689,958,8,2027-05-25,2027-05-27
+KTM,GSXR1000,Touring,Gasoline,Manual,Black,Cavite,978704,661,42,2027-05-26,2027-05-28
+Kawasaki,Ninja ZX25R,Touring,Gasoline,Automatic,Orange,Manila,255037,197,34,2027-05-27,2027-05-29
+Yamaha,Duke 790,Naked,Gasoline,Automatic,Orange,Cavite,288606,253,9,2027-05-28,2027-05-30
+Suzuki,R1,Touring,Gasoline,Automatic,Red,Davao,1129458,723,23,2027-05-29,2027-05-31
+Honda,GSXR1000,Touring,Gasoline,Automatic,Black,Manila,859110,966,35,2027-05-30,2027-06-01
+KTM,CBR650R,Naked,Gasoline,Manual,White,Davao,1109516,550,7,2027-05-31,2027-06-02
+Suzuki,Duke 790,Scooter,Gasoline,Automatic,Red,Cavite,108885,789,15,2027-06-01,2027-06-03
+Honda,GSXR1000,Scooter,Gasoline,Manual,Black,Manila,476419,818,20,2027-06-02,2027-06-04
+Honda,Ninja ZX25R,Touring,Gasoline,Manual,Orange,Cavite,795601,249,25,2027-06-03,2027-06-05
+Kawasaki,Ninja ZX25R,Scooter,Gasoline,Automatic,Black,Manila,475460,191,3,2027-06-04,2027-06-06
+Yamaha,Ninja ZX25R,Scooter,Gasoline,Automatic,Black,Cavite,440466,130,46,2027-06-05,2027-06-07
+Yamaha,Ninja ZX25R,Touring,Gasoline,Automatic,Black,Davao,1112833,761,24,2027-06-06,2027-06-08
+Suzuki,CBR650R,Scooter,Gasoline,Automatic,White,Davao,101584,438,34,2027-06-07,2027-06-09
+Yamaha,Duke 790,Touring,Gasoline,Automatic,Black,Cavite,899973,450,46,2027-06-08,2027-06-10
+KTM,R1,Sport,Gasoline,Manual,White,Manila,633351,689,22,2027-06-09,2027-06-11
+Yamaha,CBR650R,Naked,Gasoline,Automatic,Orange,Cebu,1198844,702,11,2027-06-10,2027-06-12
+Suzuki,CBR650R,Naked,Gasoline,Automatic,White,Davao,860594,950,48,2027-06-11,2027-06-13
+Yamaha,R1,Scooter,Gasoline,Automatic,Orange,Davao,250824,630,8,2027-06-12,2027-06-14
+KTM,R1,Scooter,Gasoline,Manual,Orange,Cebu,830593,206,39,2027-06-13,2027-06-15
+Kawasaki,Ninja ZX25R,Scooter,Gasoline,Automatic,White,Cavite,680699,723,43,2027-06-14,2027-06-16
+Suzuki,CBR650R,Naked,Gasoline,Manual,Red,Manila,764500,126,35,2027-06-15,2027-06-17
+Kawasaki,GSXR1000,Sport,Gasoline,Automatic,Blue,Cavite,744687,328,49,2027-06-16,2027-06-18
+Kawasaki,R1,Sport,Gasoline,Automatic,Black,Laguna,1068167,786,46,2027-06-17,2027-06-19
+Kawasaki,R1,Naked,Gasoline,Manual,Blue,Davao,103331,929,38,2027-06-18,2027-06-20
+Honda,Duke 790,Sport,Gasoline,Automatic,Black,Laguna,103004,528,8,2027-06-19,2027-06-21
+Honda,GSXR1000,Naked,Gasoline,Manual,Black,Davao,985675,227,37,2027-06-20,2027-06-22
+Kawasaki,GSXR1000,Sport,Gasoline,Manual,Orange,Davao,528013,660,27,2027-06-21,2027-06-23
+Suzuki,R1,Touring,Gasoline,Manual,Black,Laguna,269167,492,28,2027-06-22,2027-06-24
+KTM,Ninja ZX25R,Touring,Gasoline,Automatic,Black,Laguna,1011253,336,40,2027-06-23,2027-06-25
+KTM,Duke 790,Naked,Gasoline,Automatic,White,Cavite,362260,701,34,2027-06-24,2027-06-26
+Yamaha,GSXR1000,Sport,Gasoline,Automatic,Blue,Laguna,622955,333,32,2027-06-25,2027-06-27
+Suzuki,R1,Scooter,Gasoline,Manual,White,Cavite,1155878,887,15,2027-06-26,2027-06-28
+Honda,GSXR1000,Sport,Gasoline,Automatic,Black,Cavite,676822,241,44,2027-06-27,2027-06-29
+Kawasaki,Duke 790,Touring,Gasoline,Manual,Orange,Cavite,1142016,752,17,2027-06-28,2027-06-30
+Yamaha,Duke 790,Touring,Gasoline,Automatic,White,Davao,453145,873,33,2027-06-29,2027-07-01
+KTM,CBR650R,Sport,Gasoline,Manual,White,Davao,474485,602,47,2027-06-30,2027-07-02
+Honda,R1,Sport,Gasoline,Manual,Red,Laguna,874300,229,46,2027-07-01,2027-07-03
+Honda,Duke 790,Scooter,Gasoline,Manual,Black,Davao,765611,619,16,2027-07-02,2027-07-04
+Kawasaki,CBR650R,Scooter,Gasoline,Automatic,Orange,Laguna,420053,895,29,2027-07-03,2027-07-05
+KTM,CBR650R,Sport,Gasoline,Manual,White,Davao,774089,170,9,2027-07-04,2027-07-06
+Suzuki,GSXR1000,Sport,Gasoline,Manual,White,Manila,620022,947,33,2027-07-05,2027-07-07
+Honda,GSXR1000,Sport,Gasoline,Manual,Orange,Manila,425744,455,49,2027-07-06,2027-07-08
+Kawasaki,CBR650R,Sport,Gasoline,Manual,Black,Laguna,587173,340,29,2027-07-07,2027-07-09
+Suzuki,GSXR1000,Naked,Gasoline,Manual,Red,Davao,744471,616,13,2027-07-08,2027-07-10
+KTM,Duke 790,Sport,Gasoline,Manual,White,Davao,512184,937,21,2027-07-09,2027-07-11
+Honda,Ninja ZX25R,Scooter,Gasoline,Automatic,Red,Cavite,319654,969,21,2027-07-10,2027-07-12
+Suzuki,Duke 790,Touring,Gasoline,Automatic,Blue,Cebu,507991,573,5,2027-07-11,2027-07-13
+Suzuki,CBR650R,Naked,Gasoline,Manual,Black,Laguna,890935,660,10,2027-07-12,2027-07-14
+Suzuki,CBR650R,Sport,Gasoline,Automatic,Blue,Cebu,738139,635,6,2027-07-13,2027-07-15
+Honda,Duke 790,Touring,Gasoline,Automatic,Blue,Cebu,953272,582,13,2027-07-14,2027-07-16
+Honda,GSXR1000,Naked,Gasoline,Manual,Blue,Laguna,381407,671,1,2027-07-15,2027-07-17
+Yamaha,GSXR1000,Touring,Gasoline,Manual,Black,Davao,397231,660,20,2027-07-16,2027-07-18
+KTM,CBR650R,Sport,Gasoline,Manual,Black,Laguna,655770,664,47,2027-07-17,2027-07-19
+Kawasaki,R1,Sport,Gasoline,Automatic,Orange,Cebu,202989,608,46,2027-07-18,2027-07-20
+Suzuki,GSXR1000,Scooter,Gasoline,Manual,Red,Davao,906547,140,8,2027-07-19,2027-07-21
+Yamaha,Duke 790,Sport,Gasoline,Automatic,Red,Manila,356393,695,10,2027-07-20,2027-07-22
+Kawasaki,GSXR1000,Sport,Gasoline,Manual,Orange,Laguna,1044329,367,9,2027-07-21,2027-07-23
+Yamaha,Duke 790,Naked,Gasoline,Automatic,Orange,Laguna,714649,331,49,2027-07-22,2027-07-24
+Honda,CBR650R,Scooter,Gasoline,Manual,Blue,Davao,379850,395,41,2027-07-23,2027-07-25
+Suzuki,GSXR1000,Naked,Gasoline,Manual,Orange,Manila,121139,885,3,2027-07-24,2027-07-26
+Kawasaki,Duke 790,Touring,Gasoline,Automatic,White,Manila,719207,903,11,2027-07-25,2027-07-27
+Kawasaki,CBR650R,Sport,Gasoline,Automatic,Red,Davao,851965,829,12,2027-07-26,2027-07-28
+Kawasaki,R1,Touring,Gasoline,Automatic,Orange,Cavite,383446,971,10,2027-07-27,2027-07-29
+Kawasaki,Duke 790,Naked,Gasoline,Automatic,White,Laguna,1065663,854,25,2027-07-28,2027-07-30
+Kawasaki,R1,Sport,Gasoline,Automatic,White,Laguna,744006,239,49,2027-07-29,2027-07-31
+Yamaha,R1,Sport,Gasoline,Automatic,White,Cebu,1125716,704,49,2027-07-30,2027-08-01
+Suzuki,Ninja ZX25R,Naked,Gasoline,Manual,White,Davao,944785,423,25,2027-07-31,2027-08-02
+Honda,GSXR1000,Naked,Gasoline,Automatic,Blue,Cebu,917860,961,11,2027-08-01,2027-08-03
+Honda,Duke 790,Naked,Gasoline,Manual,White,Cebu,137939,607,36,2027-08-02,2027-08-04
+Honda,R1,Naked,Gasoline,Manual,Blue,Manila,103548,521,39,2027-08-03,2027-08-05
+Honda,Ninja ZX25R,Naked,Gasoline,Automatic,Blue,Laguna,536437,518,26,2027-08-04,2027-08-06
+Yamaha,CBR650R,Sport,Gasoline,Manual,White,Cebu,513917,199,14,2027-08-05,2027-08-07
+KTM,Duke 790,Naked,Gasoline,Automatic,Red,Manila,524503,606,39,2027-08-06,2027-08-08
+Suzuki,R1,Sport,Gasoline,Automatic,White,Davao,217799,227,40,2027-08-07,2027-08-09
+Kawasaki,GSXR1000,Sport,Gasoline,Manual,White,Cebu,845820,421,1,2027-08-08,2027-08-10
+KTM,Ninja ZX25R,Naked,Gasoline,Manual,White,Laguna,261789,302,4,2027-08-09,2027-08-11
+Honda,R1,Naked,Gasoline,Automatic,Red,Cebu,505643,339,30,2027-08-10,2027-08-12
+KTM,GSXR1000,Scooter,Gasoline,Automatic,Black,Davao,514352,439,12,2027-08-11,2027-08-13
+Suzuki,R1,Sport,Gasoline,Manual,Black,Cebu,882009,163,35,2027-08-12,2027-08-14
+Kawasaki,Duke 790,Naked,Gasoline,Manual,Blue,Laguna,191776,383,13,2027-08-13,2027-08-15
+Kawasaki,Duke 790,Naked,Gasoline,Manual,Blue,Manila,965678,840,31,2027-08-14,2027-08-16
+Suzuki,Duke 790,Naked,Gasoline,Manual,Red,Laguna,862119,131,38,2027-08-15,2027-08-17
+Suzuki,Ninja ZX25R,Scooter,Gasoline,Automatic,Orange,Manila,593624,173,43,2027-08-16,2027-08-18
+Honda,Duke 790,Scooter,Gasoline,Automatic,Black,Cavite,292803,662,23,2027-08-17,2027-08-19
+Kawasaki,GSXR1000,Touring,Gasoline,Automatic,Blue,Laguna,238761,285,4,2027-08-18,2027-08-20
+KTM,R1,Sport,Gasoline,Automatic,Black,Laguna,577873,993,16,2027-08-19,2027-08-21
+Yamaha,CBR650R,Touring,Gasoline,Manual,Red,Davao,437092,300,7,2027-08-20,2027-08-22
+Yamaha,GSXR1000,Naked,Gasoline,Manual,Red,Cebu,101341,715,22,2027-08-21,2027-08-23
+Suzuki,GSXR1000,Scooter,Gasoline,Automatic,Orange,Manila,439698,126,29,2027-08-22,2027-08-24
+Honda,Duke 790,Scooter,Gasoline,Automatic,Orange,Manila,388474,579,11,2027-08-23,2027-08-25
+Yamaha,Ninja ZX25R,Touring,Gasoline,Automatic,Red,Davao,853429,768,33,2027-08-24,2027-08-26
+Kawasaki,R1,Scooter,Gasoline,Automatic,Blue,Davao,803776,400,29,2027-08-25,2027-08-27
+Suzuki,Ninja ZX25R,Naked,Gasoline,Automatic,Black,Cebu,899745,622,39,2027-08-26,2027-08-28
+KTM,R1,Scooter,Gasoline,Automatic,White,Cebu,389044,753,12,2027-08-27,2027-08-29
+Suzuki,R1,Touring,Gasoline,Automatic,Orange,Laguna,158840,800,7,2027-08-28,2027-08-30
+KTM,Ninja ZX25R,Naked,Gasoline,Automatic,White,Cavite,241297,924,39,2027-08-29,2027-08-31
+Suzuki,GSXR1000,Touring,Gasoline,Automatic,Blue,Cebu,952504,152,42,2027-08-30,2027-09-01
+Suzuki,R1,Scooter,Gasoline,Manual,Orange,Davao,129156,457,48,2027-08-31,2027-09-02
+Suzuki,Ninja ZX25R,Touring,Gasoline,Automatic,White,Cebu,288281,125,26,2027-09-01,2027-09-03
+KTM,R1,Touring,Gasoline,Manual,Blue,Manila,167453,312,40,2027-09-02,2027-09-04
+KTM,CBR650R,Sport,Gasoline,Manual,Black,Cavite,1078412,180,9,2027-09-03,2027-09-05
+Suzuki,GSXR1000,Scooter,Gasoline,Automatic,Blue,Laguna,105938,671,41,2027-09-04,2027-09-06
+Yamaha,Duke 790,Scooter,Gasoline,Automatic,Orange,Manila,139164,236,34,2027-09-05,2027-09-07
+Honda,R1,Touring,Gasoline,Manual,Red,Manila,527746,922,45,2027-09-06,2027-09-08
+Honda,CBR650R,Sport,Gasoline,Manual,Black,Cavite,803559,434,13,2027-09-07,2027-09-09
+Honda,Duke 790,Scooter,Gasoline,Automatic,White,Laguna,664570,160,36,2027-09-08,2027-09-10
+KTM,Duke 790,Naked,Gasoline,Manual,Orange,Davao,482681,563,25,2027-09-09,2027-09-11
+KTM,R1,Touring,Gasoline,Automatic,Red,Laguna,561873,853,24,2027-09-10,2027-09-12
+Yamaha,Ninja ZX25R,Scooter,Gasoline,Automatic,Blue,Cebu,221900,716,44,2027-09-11,2027-09-13
+Honda,R1,Naked,Gasoline,Automatic,Red,Manila,877653,950,17,2027-09-12,2027-09-14
+Honda,CBR650R,Scooter,Gasoline,Manual,Orange,Cebu,484427,719,2,2027-09-13,2027-09-15
+Suzuki,Duke 790,Naked,Gasoline,Manual,Orange,Davao,617857,701,13,2027-09-14,2027-09-16
+KTM,R1,Touring,Gasoline,Automatic,Red,Cebu,117860,449,31,2027-09-15,2027-09-17
+Honda,Ninja ZX25R,Scooter,Gasoline,Manual,Blue,Laguna,282630,764,29,2027-09-16,2027-09-18
+Yamaha,R1,Scooter,Gasoline,Manual,Red,Cebu,748875,431,28,2027-09-17,2027-09-19
+Yamaha,GSXR1000,Sport,Gasoline,Manual,Orange,Davao,675983,658,27,2027-09-18,2027-09-20
+Honda,Ninja ZX25R,Touring,Gasoline,Manual,Orange,Davao,333078,852,15,2027-09-19,2027-09-21
+KTM,CBR650R,Naked,Gasoline,Manual,White,Davao,846887,743,31,2027-09-20,2027-09-22
+Yamaha,Duke 790,Scooter,Gasoline,Manual,White,Laguna,448893,233,40,2027-09-21,2027-09-23
+Suzuki,R1,Scooter,Gasoline,Manual,Black,Davao,1084731,496,15,2027-09-22,2027-09-24
+Yamaha,Ninja ZX25R,Naked,Gasoline,Automatic,Orange,Manila,795295,481,33,2027-09-23,2027-09-25
+Kawasaki,GSXR1000,Touring,Gasoline,Manual,White,Davao,1072652,305,20,2027-09-24,2027-09-26
+Kawasaki,Ninja ZX25R,Sport,Gasoline,Manual,Red,Cebu,1134212,480,42,2027-09-25,2027-09-27
+KTM,GSXR1000,Sport,Gasoline,Manual,Blue,Cebu,341578,800,12,2027-09-26,2027-09-28
+Honda,CBR650R,Scooter,Gasoline,Manual,Red,Cebu,363816,192,37,2027-09-27,2027-09-29
